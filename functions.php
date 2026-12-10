@@ -23,4 +23,11 @@ add_action( 'wp_enqueue_scripts', function () {
 		array( 'kverulant-parent' ),
 		$version
 	);
+
+	wp_enqueue_style(
+		'kverulant-buttons',
+		get_stylesheet_directory_uri() . '/assets/css/buttons.css',
+		array( 'kverulant-tokens' ),
+		$version
+	);
 } );

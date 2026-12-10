@@ -1,0 +1,67 @@
+/*
+ * Tlačítka (slid „Tlačítka, barvy, mezery a typografie“).
+ * Výška 44 px, Darovat 48 px, zaoblení 4 px, bez stínu, bez neaktivního stavu.
+ * Třídy mají předponu kv-, aby se nepraly s rodičovskou šablonou.
+ */
+.kv-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	min-height: var(--kv-control-h);
+	padding: 0 var(--kv-space-5);
+	border: 2px solid transparent;
+	border-radius: var(--kv-radius);
+	font-family: var(--kv-font);
+	font-size: 16px;
+	font-weight: 700;
+	line-height: 1.2;
+	text-decoration: none;
+	cursor: pointer;
+	box-shadow: none;
+}
+
+.kv-btn:focus-visible {
+	outline: 3px solid var(--kv-blue);
+	outline-offset: 2px;
+}
+
+/* Hlavní (modré) */
+.kv-btn--primary {
+	background: var(--kv-blue);
+	color: var(--kv-white);
+}
+.kv-btn--primary:hover {
+	background: var(--kv-blue-hover);
+	color: var(--kv-white);
+}
+
+/* Vedlejší (ohraničené), např. „Zobrazit vše“ */
+.kv-btn--outline {
+	background: transparent;
+	border-color: var(--kv-blue);
+	color: var(--kv-blue);
+}
+.kv-btn--outline:hover {
+	background: var(--kv-bg-box);
+	color: var(--kv-blue);
+}
+
+/* Darovat: jediné červené tlačítko. Text min. 19 px tučně kvůli kontrastu (4,4 : 1). */
+.kv-btn--donate {
+	min-height: var(--kv-donate-h);
+	padding: 0 var(--kv-space-6);
+	background: var(--kv-red);
+	color: var(--kv-white);
+	font-size: 19px;
+}
+.kv-btn--donate:hover {
+	background: var(--kv-red-hover);
+	color: var(--kv-white);
+}
+
+/* Na celou šířku (mobil, box s darem) */
+.kv-btn--block {
+	display: flex;
+	width: 100%;
+}
