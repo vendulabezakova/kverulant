@@ -1,0 +1,35 @@
+/* Návrhové tokeny z prezentace „Kverulant.org – redesign poznámky“. */
+:root {
+  /* Barvy */
+  --kv-blue: #312782;
+  --kv-blue-hover: #251d63;
+  --kv-red: #ee1718;          /* jen tlačítka k daru */
+  --kv-red-hover: #d61516;
+  --kv-white: #ffffff;
+  --kv-bg-section: #f7f6fa;   /* pozadí sekcí */
+  --kv-bg-box: #efeef5;       /* pozadí boxů */
+  --kv-line: #e5e7eb;         /* linky, okraje */
+  --kv-text: #1f2937;
+  --kv-muted: #6b7280;
+  --kv-error: #b42318;
+
+  /* Mezery (škála 4·8·12·16·24·32·48·64 px) */
+  --kv-space-1: 4px;
+  --kv-space-2: 8px;
+  --kv-space-3: 12px;
+  --kv-space-4: 16px;
+  --kv-space-5: 24px;
+  --kv-space-6: 32px;
+  --kv-space-7: 48px;
+  --kv-space-8: 64px;
+
+  /* Tvary a výšky */
+  --kv-radius: 4px;
+  --kv-control-h: 44px;       /* tlačítka a pole */
+  --kv-donate-h: 48px;        /* tlačítko Darovat */
+  --kv-header-h: 80px;
+  --kv-header-h-mobile: 64px;
+
+  /* Písmo */
+  --kv-font: "Open Sans", sans-serif;
+}

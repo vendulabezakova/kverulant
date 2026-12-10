@@ -1,0 +1,11 @@
+/*
+Theme Name:   Kverulant Child
+Theme URI:    https://www.kverulant.org/
+Description:  Redesign kverulant.org (child theme). Mění vzhled, ne obsah.
+Author:       Vendula Bezáková
+Template:     wp-theme-kverulant
+Version:      0.1.0
+Text Domain:  kverulant-child
+*/
+
+/* Samotný vzhled je v assets/css/. Tenhle soubor musí zůstat v kořeni kvůli hlavičce výše. */
