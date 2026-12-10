@@ -30,4 +30,11 @@ add_action( 'wp_enqueue_scripts', function () {
 		array( 'kverulant-tokens' ),
 		$version
 	);
+
+	wp_enqueue_style(
+		'kverulant-card',
+		get_stylesheet_directory_uri() . '/assets/css/card.css',
+		array( 'kverulant-tokens' ),
+		$version
+	);
 } );

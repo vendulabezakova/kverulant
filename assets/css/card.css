@@ -1,0 +1,79 @@
+/*
+ * Karta kauzy a článku (slid „Karta kauzy a článku“).
+ * Stejná karta pro kauzy i aktuality. Na mobilu pod sebou, mezi kartami dělicí linka.
+ * Bez rámečku na počítači.
+ */
+.kv-cards {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 0;
+}
+
+.kv-card {
+	display: flex;
+	flex-direction: column;
+	gap: var(--kv-space-3);
+	padding: var(--kv-space-5) 0;
+	border-bottom: 1px solid var(--kv-line);
+	font-family: var(--kv-font);
+}
+
+.kv-card__img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	object-fit: cover;
+	border-radius: var(--kv-radius);
+}
+
+.kv-card__title {
+	margin: 0;
+	font-size: 20px;
+	line-height: 1.3;
+	font-weight: 700;
+	color: var(--kv-blue);
+}
+
+.kv-card__title a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.kv-card__excerpt {
+	margin: 0;
+	flex: 1;
+	font-size: 15px;
+	line-height: 1.6;
+	color: #4b5563;
+}
+
+.kv-card__more {
+	font-size: 15px;
+	font-weight: 700;
+	color: var(--kv-blue);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.kv-card__more:hover {
+	color: var(--kv-blue-hover);
+}
+
+.kv-cards__more {
+	display: flex;
+	justify-content: center;
+	margin-top: var(--kv-space-6);
+}
+
+/* Počítač: tři sloupce, bez dělicí linky */
+@media (min-width: 768px) {
+	.kv-cards {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: var(--kv-space-5);
+	}
+
+	.kv-card {
+		padding: 0;
+		border-bottom: 0;
+	}
+}
