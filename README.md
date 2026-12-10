@@ -11,3 +11,6 @@ Redesign kverulant.org jako child theme nad rodičovskou šablonou `kverulant` (
 - `style.css`: hlavička child theme (název, rodič, verze).
 - `functions.php`: načtení stylů.
 - `assets/css/tokens.css`: návrhové tokeny.
+
+## Náhled pro klienta (GitHub Pages)
+Úvodní stránka `index.html` odkazuje na prototypy a náhledy komponent. Stránky mají `noindex`, aby se neobjevily ve vyhledávání. Do šablony se `design/`, `preview/` ani `index.html` při nasazení nenahrávají.
