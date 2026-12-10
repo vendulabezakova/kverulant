@@ -1,6 +1,6 @@
 # Kverulant: child theme
 
-Redesign kverulant.org jako child theme nad rodičovskou šablonou `wp-theme-kverulant`.
+Redesign kverulant.org jako child theme nad rodičovskou šablonou `kverulant` (repozitář `wp-theme-kverulant`).
 
 ## Pravidla
 - Mění se vzhled, UX a SEO, **obsah webu se nemění**.
