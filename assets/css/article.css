@@ -27,9 +27,9 @@
 /* Běžný text: zarovnání doleva (rodič má do bloku, to dělá v úzkém sloupci mezery mezi slovy). */
 #affair-body.casses p,
 #affair-body.casses li {
-	font-size: 18px;
+	font-size: 16px;
 	line-height: 1.7;
-	font-weight: 400; /* rodič má běžný text v tloušťce 300, na 18 px je to příliš tenké */
+	font-weight: 400; /* rodič má běžný text v tloušťce 300, je to příliš tenké */
 	text-align: left;
 }
 
