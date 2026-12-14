@@ -35,5 +35,10 @@ add_action( 'wp_enqueue_scripts', function () {
 	wp_enqueue_style( 'kverulant-footer', $base . 'footer.css', array( 'kverulant-buttons' ), $version );
 	wp_enqueue_style( 'kverulant-card', $base . 'card.css', array( 'kverulant-tokens' ), $version );
 
+	/* Tělo článku: jen detail kauzy (rodičovská šablona single-cases.php, #affair-body). */
+	if ( is_singular( 'cases' ) ) {
+		wp_enqueue_style( 'kverulant-article', $base . 'article.css', array( 'kverulant-tokens', 'kverulant-buttons' ), $version );
+	}
+
 	wp_enqueue_script( 'kverulant-header', get_stylesheet_directory_uri() . '/assets/js/header.js', array(), $version, true );
 }, 20 );
