@@ -20,3 +20,17 @@ Web: http://localhost:8080, správa: http://localhost:8080/wp-admin (admin / adm
 ```bash
 docker compose down -v
 ```
+
+## Chybové hlášky (ladění)
+Test běží s `WP_DEBUG`, ale hlášky se nezobrazují na stránce (rodičovská šablona jich vypisuje několik, třeba o zastaralých skriptech pro IE). Zapisují se do logu:
+
+```bash
+docker compose exec wordpress tail -n 50 /var/www/html/wp-content/debug.log
+```
+
+Nastavení v `docker-compose.yml` se použije jen při první instalaci. Na už běžící test ho přepneš jednou:
+
+```bash
+docker compose run --rm wpcli wp config set WP_DEBUG_DISPLAY false --raw
+docker compose run --rm wpcli wp config set WP_DEBUG_LOG true --raw
+```
