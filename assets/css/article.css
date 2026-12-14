@@ -1,0 +1,172 @@
+/* Detail kauzy: typografie obsahu.
+   Jen vzhled. Text článků se nemění, nic se do něj nepřidává.
+   Cílí na kontejner z rodičovského single-cases.php: <div class="col-lg-9 casses" id="affair-body">.
+   Selektory začínají #affair-body.casses, aby bez !important přebily rodičovské .casses p,
+   .page iframe a .wp-block-image figcaption (to má v rodiči !important, proto ho přebíjíme také). */
+
+#affair-body.casses {
+	--kv-measure: 760px; /* šířka sloupce s textem, zhruba 70 znaků na řádek */
+	color: var(--kv-text);
+	font-family: var(--kv-font);
+}
+
+#affair-body.casses > * {
+	max-width: var(--kv-measure);
+}
+
+/* Nadpis. Červená je podle tokenů jen pro dary, verzálky pryč. */
+#affair-body.casses > h1 {
+	margin: 0 0 var(--kv-space-4);
+	color: var(--kv-blue);
+	font-size: 34px;
+	line-height: 1.2;
+	font-weight: 700;
+	text-transform: none;
+}
+
+/* Běžný text: zarovnání doleva (rodič má do bloku, to dělá v úzkém sloupci mezery mezi slovy). */
+#affair-body.casses p,
+#affair-body.casses li {
+	font-size: 18px;
+	line-height: 1.7;
+	font-weight: 400; /* rodič má běžný text v tloušťce 300, na 18 px je to příliš tenké */
+	text-align: left;
+}
+
+#affair-body.casses p {
+	margin: 0 0 1.1em;
+}
+
+#affair-body.casses ul,
+#affair-body.casses ol {
+	margin: 0 0 1.1em;
+	padding-left: 1.4em;
+}
+
+#affair-body.casses li {
+	margin-bottom: var(--kv-space-2);
+}
+
+#affair-body.casses p a,
+#affair-body.casses li a {
+	color: var(--kv-blue);
+	text-decoration: underline;
+	text-underline-offset: 2px;
+}
+
+#affair-body.casses p a:hover,
+#affair-body.casses li a:hover {
+	color: var(--kv-blue-hover);
+}
+
+/* Perex: úplně první odstavec, pokud je celý tučný. Mírně větší a střední tloušťka.
+   Pozor: Open Sans 600 existuje jen tehdy, když se načte (rodič načítá jen 300, 400, 700). */
+#affair-body.casses > p:first-of-type:has(> strong:only-child) {
+	margin-bottom: var(--kv-space-6);
+	font-size: 20px;
+	line-height: 1.6;
+	font-weight: 600;
+}
+
+#affair-body.casses > p:first-of-type:has(> strong:only-child) strong {
+	font-weight: inherit;
+}
+
+/* Mezititulky: skutečné H2 (nový obsah) a staré samostatné tučné odstavce vypadají stejně. */
+#affair-body.casses > h2,
+#affair-body.casses > p:not(:first-of-type):has(> strong:only-child) {
+	margin: var(--kv-space-7) 0 var(--kv-space-3);
+	color: var(--kv-blue);
+	font-size: 22px;
+	line-height: 1.3;
+	font-weight: 700;
+}
+
+/* Velké počáteční písmeno (blok Gutenbergu) se nepoužívá. Zaškrtnutí u redaktorů zůstane bez efektu. */
+#affair-body.casses p.has-drop-cap::first-letter {
+	float: none;
+	margin: 0;
+	padding: 0;
+	font-size: inherit;
+	font-style: inherit;
+	font-weight: inherit;
+	line-height: inherit;
+	text-transform: none;
+}
+
+#affair-body.casses p.has-drop-cap::after {
+	content: none;
+	display: none;
+}
+
+#affair-body.casses > h3 {
+	margin: var(--kv-space-6) 0 var(--kv-space-3);
+	color: var(--kv-blue);
+	font-size: 19px;
+	line-height: 1.3;
+	font-weight: 700;
+}
+
+/* Obrázky a popisky. Rodič dává popisky modře a doprava přes !important. */
+#affair-body.casses figure {
+	margin: var(--kv-space-6) 0;
+}
+
+#affair-body.casses figure img {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+#affair-body.casses figcaption,
+#affair-body.casses figcaption span,
+#affair-body.casses .wp-caption-text {
+	margin: var(--kv-space-2) 0 0;
+	color: var(--kv-muted) !important;
+	font-size: 14px;
+	line-height: 1.5;
+	font-weight: 400 !important;
+	text-align: left !important;
+}
+
+/* Obrázek, který někdo omylem vložil do popisku, nesmí přetéct. */
+#affair-body.casses figcaption img {
+	max-width: 100%;
+	height: auto;
+}
+
+/* Videa: rodič jim dává pevnou šířku v pixelech (820 a 510 px), na mobilu přetékají. */
+#affair-body.casses iframe {
+	display: block;
+	width: 100%;
+	max-width: 100%;
+	height: auto;
+	aspect-ratio: 16 / 9;
+	border: 0;
+}
+
+/* Sdílecí tlačítka (plugin) jen odsadíme. */
+#affair-body.casses > .wp-socializer {
+	margin: var(--kv-space-5) 0;
+}
+
+@media (max-width: 575px) {
+	#affair-body.casses > h1 {
+		font-size: 28px;
+	}
+
+	#affair-body.casses p,
+	#affair-body.casses li {
+		font-size: 17px;
+	}
+
+	#affair-body.casses > p:first-of-type:has(> strong:only-child) {
+		font-size: 19px;
+	}
+
+	#affair-body.casses > h2,
+	#affair-body.casses > p:not(:first-of-type):has(> strong:only-child) {
+		margin-top: var(--kv-space-6);
+		font-size: 20px;
+	}
+}
