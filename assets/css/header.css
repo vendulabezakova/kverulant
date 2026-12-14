@@ -164,19 +164,21 @@
 	border: 2px solid var(--kv-blue);
 	border-radius: var(--kv-radius);
 	color: var(--kv-blue);
+	/* bílý proužek kolem okraje: modrý rámeček je vidět i na tmavé patičce a modrých blocích */
+	box-shadow: 0 0 0 2px var(--kv-white), 0 4px 12px rgba(0, 0, 0, .25);
 	opacity: 0;
 	pointer-events: none;
 	transition: opacity .2s;
 }
 
+/* Šipka nahoru se stopkou, tloušťka 3 px */
 .kv-top::before {
 	content: "";
-	width: 12px;
-	height: 12px;
-	margin-top: 5px;
-	border-left: 3px solid currentColor;
-	border-top: 3px solid currentColor;
-	transform: rotate(45deg);
+	width: 28px;
+	height: 28px;
+	background: currentColor;
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20V5M5 12l7-7 7 7'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20V5M5 12l7-7 7 7'/%3E%3C/svg%3E") center / contain no-repeat;
 }
 
 .kv-top.is-visible {
@@ -285,6 +287,27 @@
 		top: 8px;
 	}
 
+	/* Otevřené menu: hamburger se změní na křížek */
+	.kv-header__toggle span,
+	.kv-header__toggle span::before,
+	.kv-header__toggle span::after {
+		transition: top .2s, transform .2s, background-color .2s;
+	}
+
+	.kv-header__toggle[aria-expanded="true"] span {
+		background-color: transparent;
+	}
+
+	.kv-header__toggle[aria-expanded="true"] span::before {
+		top: 0;
+		transform: rotate(45deg);
+	}
+
+	.kv-header__toggle[aria-expanded="true"] span::after {
+		top: 0;
+		transform: rotate(-45deg);
+	}
+
 	.kv-nav {
 		position: fixed;
 		top: var(--kv-bar-h);
@@ -303,6 +326,18 @@
 
 	.admin-bar .kv-nav {
 		top: calc(46px + var(--kv-bar-h));
+	}
+
+	/* Do 600 px WordPress admin lištu při scrollu odroluje pryč, takže po scrollu
+	   se lišta přilepí k hornímu okraji (jinak nad ní zůstane 46px mezera). */
+	@media (max-width: 600px) {
+		.admin-bar .kv-header.is-scrolled .kv-header__bar {
+			top: 0;
+		}
+
+		.admin-bar .kv-header.is-scrolled .kv-nav {
+			top: var(--kv-bar-h);
+		}
 	}
 
 	.kv-nav.is-open {
