@@ -1,0 +1,11 @@
+/* Open Sans, vlastní hosting (SIL Open Font License, licence je v assets/fonts/OFL.txt).
+   Jeden proměnný soubor pokrývá tloušťky 300 až 800, takže funguje i 600.
+   Obsahuje latinku a latin-ext (české znaky). Rodičovský požadavek na Google Fonts
+   se vypíná ve functions.php. */
+@font-face {
+	font-family: "Open Sans";
+	src: url("../fonts/OpenSans-latin-ext.woff") format("woff");
+	font-weight: 300 800;
+	font-style: normal;
+	font-display: swap;
+}
