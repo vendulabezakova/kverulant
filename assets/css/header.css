@@ -1,0 +1,365 @@
+/*
+ * Hlavička (slid „Hlavička: návrh“).
+ * Počítač: výška 80 px. Mobil: větší logo (výška lišty 80 px), při scrollu se lišta zmenší na 56 px.
+ * Místo pro hlavičku má pevnou výšku, takže se obsah pod ní nikdy neposune (CLS).
+ */
+.kv-header {
+	--kv-bar-h: var(--kv-header-h);
+	position: relative;
+	z-index: 1000;
+	height: var(--kv-header-h);
+	font-family: var(--kv-font);
+}
+
+.kv-header__bar {
+	height: var(--kv-bar-h);
+	background: var(--kv-white);
+	border-bottom: 1px solid var(--kv-line);
+}
+
+.kv-header__inner {
+	display: flex;
+	align-items: center;
+	gap: var(--kv-space-6);
+	box-sizing: border-box;
+	max-width: 1264px;
+	height: 100%;
+	margin: 0 auto;
+	padding: 0 var(--kv-space-7);
+}
+
+.kv-header__logo {
+	display: block;
+	flex: none;
+}
+
+.kv-header__logo img {
+	display: block;
+	width: auto;
+	height: 52px;
+}
+
+.kv-nav {
+	display: flex;
+	flex: 1;
+	align-items: center;
+	justify-content: flex-end;
+	gap: var(--kv-space-6);
+}
+
+.kv-nav__list {
+	display: flex;
+	gap: var(--kv-space-6);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.kv-nav__item {
+	position: relative;
+	margin: 0;
+}
+
+.kv-nav__link {
+	display: inline-flex;
+	align-items: center;
+	min-height: var(--kv-control-h);
+	padding: 0;
+	border: 0;
+	background: none;
+	font-family: var(--kv-font);
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 1.2;
+	color: var(--kv-text);
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.kv-nav__link:hover,
+.kv-nav__item.is-open > .kv-nav__link,
+.kv-nav__item.is-current > .kv-nav__link {
+	color: var(--kv-blue);
+}
+
+.kv-nav__toggle::after {
+	content: "";
+	width: 6px;
+	height: 6px;
+	margin: -3px 0 0 8px;
+	border-right: 2px solid currentColor;
+	border-bottom: 2px solid currentColor;
+	transform: rotate(45deg);
+}
+
+.kv-nav__link:focus-visible,
+.kv-nav__sublink:focus-visible,
+.kv-header__toggle:focus-visible,
+.kv-top:focus-visible {
+	outline: 3px solid var(--kv-blue);
+	outline-offset: 2px;
+}
+
+.kv-nav__sub {
+	position: absolute;
+	top: 100%;
+	left: calc(-1 * var(--kv-space-4));
+	display: none;
+	min-width: 240px;
+	margin: var(--kv-space-2) 0 0;
+	padding: var(--kv-space-2) 0;
+	list-style: none;
+	background: var(--kv-white);
+	border: 1px solid var(--kv-line);
+	border-radius: var(--kv-radius);
+}
+
+.kv-nav__item.is-open > .kv-nav__sub {
+	display: block;
+}
+
+.kv-nav__subitem {
+	margin: 0;
+}
+
+.kv-nav__sublink {
+	display: flex;
+	align-items: center;
+	min-height: var(--kv-control-h);
+	padding: 0 var(--kv-space-4);
+	font-size: 16px;
+	font-weight: 600;
+	color: var(--kv-text);
+	text-decoration: none;
+}
+
+.kv-nav__sublink:hover,
+.kv-nav__subitem.is-current > .kv-nav__sublink {
+	background: var(--kv-bg-section);
+	color: var(--kv-blue);
+}
+
+.kv-header__toggle {
+	display: none;
+}
+
+/* Plovoucí Darovat: počítač = svislý pruh u pravého okraje, mobil = lišta dole */
+.kv-float-donate {
+	position: fixed;
+	z-index: 999;
+}
+
+/* Tlačítko Nahoru (obrácené barvy: bílé s modrým okrajem) */
+.kv-top {
+	position: fixed;
+	right: var(--kv-space-5);
+	bottom: var(--kv-space-5);
+	z-index: 999;
+	display: none;
+	align-items: center;
+	justify-content: center;
+	width: 56px;
+	height: 56px;
+	background: var(--kv-white);
+	border: 2px solid var(--kv-blue);
+	border-radius: var(--kv-radius);
+	color: var(--kv-blue);
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity .2s;
+}
+
+.kv-top::before {
+	content: "";
+	width: 12px;
+	height: 12px;
+	margin-top: 5px;
+	border-left: 3px solid currentColor;
+	border-top: 3px solid currentColor;
+	transform: rotate(45deg);
+}
+
+.kv-top.is-visible {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.kv-top:hover {
+	background: var(--kv-bg-box);
+}
+
+@media (min-width: 992px) {
+	.kv-float-donate {
+		top: 50%;
+		right: 0;
+		transform: translateY(-50%);
+	}
+
+	.kv-float-donate .kv-btn {
+		width: 56px;
+		min-height: 160px;
+		padding: var(--kv-space-5) 0;
+		border-radius: 0 var(--kv-radius) var(--kv-radius) 0;
+		writing-mode: vertical-rl;
+		transform: rotate(180deg);
+		letter-spacing: .04em;
+	}
+
+	.kv-top {
+		display: flex;
+	}
+}
+
+@media (max-width: 991.98px) {
+	.kv-header {
+		--kv-bar-h: 80px;
+		height: 80px;
+	}
+
+	.kv-header.is-scrolled {
+		--kv-bar-h: 56px;
+	}
+
+	.kv-header__bar {
+		position: fixed;
+		top: 0;
+		right: 0;
+		left: 0;
+		transition: height .2s;
+	}
+
+	.admin-bar .kv-header__bar {
+		top: 46px;
+	}
+
+	.kv-header__inner {
+		gap: var(--kv-space-3);
+		padding: 0 var(--kv-space-4);
+	}
+
+	.kv-header__logo img {
+		height: 56px;
+		transition: height .2s;
+	}
+
+	.kv-header.is-scrolled .kv-header__logo img {
+		height: 36px;
+	}
+
+	.kv-header__toggle {
+		display: flex;
+		flex: none;
+		align-items: center;
+		justify-content: center;
+		width: var(--kv-control-h);
+		height: var(--kv-control-h);
+		margin-left: auto;
+		padding: 0;
+		background: none;
+		border: 0;
+		cursor: pointer;
+	}
+
+	.kv-header__toggle span,
+	.kv-header__toggle span::before,
+	.kv-header__toggle span::after {
+		display: block;
+		width: 24px;
+		height: 3px;
+		background: var(--kv-blue);
+		border-radius: 2px;
+		content: "";
+	}
+
+	.kv-header__toggle span {
+		position: relative;
+	}
+
+	.kv-header__toggle span::before {
+		position: absolute;
+		top: -8px;
+	}
+
+	.kv-header__toggle span::after {
+		position: absolute;
+		top: 8px;
+	}
+
+	.kv-nav {
+		position: fixed;
+		top: var(--kv-bar-h);
+		right: 0;
+		bottom: 64px; /* nechá viditelnou spodní lištu Darovat */
+		left: 0;
+		display: none;
+		flex-direction: column;
+		align-items: stretch;
+		justify-content: flex-start;
+		gap: var(--kv-space-5);
+		padding: var(--kv-space-4);
+		overflow-y: auto;
+		background: var(--kv-white);
+	}
+
+	.admin-bar .kv-nav {
+		top: calc(46px + var(--kv-bar-h));
+	}
+
+	.kv-nav.is-open {
+		display: flex;
+	}
+
+	.kv-nav__list {
+		flex-direction: column;
+		gap: 0;
+	}
+
+	.kv-nav__item {
+		border-bottom: 1px solid var(--kv-line);
+	}
+
+	.kv-nav__link {
+		justify-content: space-between;
+		width: 100%;
+		min-height: 52px;
+		font-size: 18px;
+	}
+
+	.kv-nav__sub {
+		position: static;
+		min-width: 0;
+		margin: 0 0 var(--kv-space-3);
+		padding: 0;
+		border: 0;
+	}
+
+	.kv-nav__sublink {
+		padding: 0 var(--kv-space-4);
+	}
+
+	.kv-nav .kv-btn--donate {
+		display: none;
+	}
+
+	html.kv-nav-open {
+		overflow: hidden;
+	}
+
+	.kv-float-donate {
+		right: 0;
+		bottom: 0;
+		left: 0;
+		padding: var(--kv-space-2) var(--kv-space-4);
+		background: var(--kv-white);
+		border-top: 1px solid var(--kv-line);
+	}
+
+	.kv-float-donate .kv-btn {
+		display: flex;
+		width: 100%;
+	}
+
+	body {
+		padding-bottom: 64px;
+	}
+}
