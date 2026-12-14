@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="stylesheet" href="../design/fonts/fonts.css"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Náhled patičky</title>
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/buttons.css">
+<link rel="stylesheet" href="../assets/css/footer.css">
+<style>body{margin:0;font-family:var(--kv-font);color:var(--kv-text)}main{max-width:1000px;margin:0 auto;padding:32px}main p{height:240px;background:var(--kv-bg-section);padding:16px}</style>
+</head><body>
+<main><p>Obsah stránky</p></main>
+<!-- Značky odpovídají tomu, co vytvoří footer.php. Menu Web a sítě jsou ukázkové. Formulář newsletteru je v náhledu jen vzorový (neodesílá). -->
+<footer id="kv-footer" class="kv-footer">
+        <div class="kv-footer__inner">
+            <div class="kv-footer__grid">
+
+                <div class="kv-footer__brand">
+                    <span class="kv-footer__logo">
+                                                    <img src="../design/prototypes/logo.png" alt="Kverulant.org">
+                                            </span>
+                </div>
+
+                <div class="kv-footer__newsletter">
+                    <h2 class="kv-footer__title">Newsletter</h2>
+                    <p class="kv-footer__lead">Chcete dostávat informace o nejdůležitějších kauzách?</p>
+                    <form class="kv-footer__form" action="#" onsubmit="return false" method="post" target="_blank">
+                        <label class="kv-sr-only" for="kv-nl-email">Váš e-mail</label>
+                        <input class="kv-footer__input" type="email" id="kv-nl-email" name="EMAIL" placeholder="váš@email.cz" autocomplete="email" required>
+                        <div class="kv-sr-only" aria-hidden="true"><input type="text" name="b_5099a587511f4f2b9e44a8ef6_67322835ea" tabindex="-1" value=""></div>
+                        <button class="kv-btn kv-footer__btn" type="submit">Odebírat</button>
+                    </form>
+                </div>
+
+                                    <nav class="kv-footer__web" aria-labelledby="kv-footer-web">
+                        <h2 class="kv-footer__title" id="kv-footer-web">Web</h2>
+                        <ul class="kv-footer__links"><li class="menu-item"><a href="#">Kauzy</a></li><li class="menu-item"><a href="#">Aktuality</a></li><li class="menu-item"><a href="#">O nás</a></li><li class="menu-item"><a href="#">Zapojte se</a></li><li class="menu-item"><a href="#">Aprílové vtipy</a></li><li class="menu-item kv-lang-en"><a lang="en" href="#"><svg class="kv-footer__flag" viewBox="0 0 60 30" width="24" height="12" aria-hidden="true" focusable="false"><clipPath id="kv-flag-clip"><path d="M30 15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0 0v30h60v-30z" fill="#012169"/><path d="M0 0l60 30m0-30l-60 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30l-60 30" clip-path="url(#kv-flag-clip)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30m-30-15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30m-30-15h60" stroke="#C8102E" stroke-width="6"/></svg>About Kverulant</a></li></ul>                    </nav>
+                
+                <div class="kv-footer__contact">
+                    <h2 class="kv-footer__title">Kontakt</h2>
+                    <address class="kv-footer__address">
+                        Kverulant.org o.p.s.<br>
+                        Pražská 1148, Praha 10, 102 00<br>
+                        <a href="mailto:info@kverulant.org">info@kverulant.org</a><br>
+                        IČO 28925165 &middot; <a class="kv-footer__underline" href="https://or.justice.cz/ias/ui/rejstrik-$firma?ico=28925165" target="_blank" rel="noopener">Výpis z rejstříku</a>
+                    </address>
+                </div>
+
+                                    <div class="kv-footer__social">
+                        <h2 class="kv-footer__title">Sítě</h2>
+                        <ul class="kv-footer__icons">
+                                                            <li><a class="kv-footer__icon" href="https://www.facebook.com/Kverulant.org/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><text x="12" y="19" text-anchor="middle" font-family="Open Sans, sans-serif" font-weight="700" font-size="20" fill="currentColor" stroke="none">f</text></svg></a></li>
+                                                            <li><a class="kv-footer__icon" href="https://x.com/x" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 5l14 14M19 5L5 19"/></svg></a></li>
+                                                            <li><a class="kv-footer__icon" href="https://youtube.com/x" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="12" rx="3.5"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"/></svg></a></li>
+                                                            <li><a class="kv-footer__icon" href="https://instagram.com/x" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="currentColor"/></svg></a></li>
+                                                            <li><a class="kv-footer__icon" href="https://linkedin.com/x" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><text x="12" y="18" text-anchor="middle" font-family="Open Sans, sans-serif" font-weight="700" font-size="14" fill="currentColor" stroke="none">in</text></svg></a></li>
+                                                            <li><a class="kv-footer__icon" href="https://example.org/podcast" target="_blank" rel="noopener" aria-label="Podcast Kverulant se ptá"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4M9 21h6"/></svg></a></li>
+                                                    </ul>
+                    </div>
+                
+            </div>
+
+            <ul class="kv-footer__legal">
+                <li>&copy; 2026 Kverulant.org o.p.s.</li>
+                <li><a href="http://localhost:8080/podminky-pro-uzivatele-internetovych-stranek">Ochrana údajů</a></li>
+                <li><a href="http://wayback.webarchiv.cz/wayback/*/http://www.kverulant.org" target="_blank" rel="noopener">Archiv Národní knihovny</a></li>
+                <li><a href="https://www.ochranademokracie.cz/" target="_blank" rel="noopener">Síť k ochraně demokracie</a></li>
+            </ul>
+        </div>
+    </footer>
+</body></html>

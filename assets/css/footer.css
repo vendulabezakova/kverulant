@@ -1,0 +1,292 @@
+/*
+ * Patička (slid „Patička: návrh 1“, bez boxu k daru).
+ * Počítač (od 992 px): logo | Kontakt | Web | Newsletter + Sítě. Mobil: logo, Newsletter, Web, Kontakt, Sítě.
+ * Třídy mají předponu kv-, aby se nepraly s rodičovskou šablonou.
+ */
+.kv-footer {
+	--kv-footer-muted: #c9c5ee;  /* nadpisy sloupců */
+	--kv-footer-text: #e5e3f7;   /* odstavce */
+	--kv-footer-line: #5b52a8;   /* dělicí linka */
+	clear: both;
+	background: var(--kv-blue);
+	color: var(--kv-white);
+	font-family: var(--kv-font);
+	font-size: 15px;
+	font-weight: 400;
+	line-height: 1.6;
+}
+
+.kv-footer *,
+.kv-footer *::before,
+.kv-footer *::after {
+	box-sizing: border-box;
+}
+
+.kv-footer__inner {
+	max-width: 1264px;
+	margin: 0 auto;
+	padding: var(--kv-space-6) var(--kv-space-4) var(--kv-space-5);
+}
+
+.kv-footer a {
+	color: var(--kv-white);
+	text-decoration: none;
+}
+
+.kv-footer a:hover {
+	color: var(--kv-white);
+	text-decoration: underline;
+}
+
+.kv-footer a:focus-visible {
+	outline: 3px solid var(--kv-white);
+	outline-offset: 3px;
+}
+
+:where(.kv-footer) ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.kv-footer a.kv-footer__underline,
+.kv-footer a.kv-footer__underline:hover {
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+/* Rozložení: pořadí ve zdrojáku = pořadí na mobilu */
+.kv-footer__grid {
+	display: grid;
+	gap: var(--kv-space-5);
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.kv-footer__title {
+	margin: 0 0 var(--kv-space-3);
+	padding: 0;
+	color: var(--kv-footer-muted);
+	font-family: var(--kv-font);
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: .06em;
+	line-height: 1.4;
+	text-transform: uppercase;
+}
+
+/* Logo v bílém boxu */
+.kv-footer__logo {
+	display: inline-block;
+	max-width: 100%;
+	padding: var(--kv-space-3) var(--kv-space-4);
+	background: var(--kv-white);
+	border-radius: var(--kv-radius);
+	color: var(--kv-blue);
+	font-size: 20px;
+	font-weight: 700;
+}
+
+.kv-footer__logo img {
+	display: block;
+	width: 230px;
+	max-width: 100%;
+	height: auto;
+}
+
+/* Newsletter */
+.kv-footer__lead {
+	margin: 0 0 var(--kv-space-3);
+	color: var(--kv-white);
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.kv-footer__form {
+	position: relative;
+	display: flex;
+	gap: var(--kv-space-2);
+}
+
+.kv-footer__input {
+	flex: 1 1 auto;
+	min-width: 0;
+	height: var(--kv-control-h);
+	margin: 0;
+	padding: 0 14px;
+	background: var(--kv-white);
+	border: 2px solid var(--kv-white);
+	border-radius: var(--kv-radius);
+	box-shadow: none;
+	color: var(--kv-text);
+	font-family: var(--kv-font);
+	font-size: 15px;
+}
+
+.kv-footer__input::placeholder {
+	color: var(--kv-muted);
+	opacity: 1;
+}
+
+.kv-footer__input:focus-visible {
+	outline: 3px solid var(--kv-footer-muted);
+	outline-offset: 2px;
+}
+
+/* Bílé tlačítko na modrém pozadí (obrácené barvy) */
+.kv-footer__btn {
+	flex: none;
+	background: var(--kv-white);
+	border-color: var(--kv-white);
+	color: var(--kv-blue);
+}
+
+.kv-footer .kv-footer__btn:hover {
+	background: var(--kv-bg-box);
+	border-color: var(--kv-bg-box);
+	color: var(--kv-blue);
+	text-decoration: none;
+}
+
+.kv-footer__btn:focus-visible {
+	outline: 3px solid var(--kv-white);
+	outline-offset: 2px;
+}
+
+/* Web: odkazy z menu Patička */
+.kv-footer__links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 var(--kv-space-5);
+}
+
+.kv-footer__links li {
+	margin: 0;
+	line-height: 2;
+}
+
+.kv-footer__links .kv-lang-en {
+	flex-basis: 100%;
+	margin-top: var(--kv-space-1);
+}
+
+.kv-footer__flag {
+	display: inline-block;
+	margin-right: var(--kv-space-2);
+	vertical-align: -1px;
+	border-radius: 2px;
+}
+
+/* Kontakt */
+.kv-footer__address {
+	margin: 0;
+	color: var(--kv-white);
+	font-style: normal;
+	font-weight: 400;
+	line-height: 1.8;
+}
+
+/* Sítě */
+.kv-footer__icons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--kv-space-3);
+}
+
+.kv-footer .kv-footer__icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	background: var(--kv-white);
+	border-radius: 50%;
+	color: var(--kv-blue);
+}
+
+.kv-footer a.kv-footer__icon:hover {
+	background: var(--kv-bg-box);
+	color: var(--kv-blue);
+	text-decoration: none;
+}
+
+/* Spodní řádek: dokumenty a důvěra */
+.kv-footer__legal {
+	margin: var(--kv-space-5) 0 0;
+	padding-top: var(--kv-space-4);
+	border-top: 1px solid var(--kv-footer-line);
+	color: #d6d3f2;
+	font-size: 13px;
+	line-height: 1.7;
+}
+
+.kv-footer__legal li {
+	display: inline;
+}
+
+.kv-footer__legal li + li::before {
+	margin: 0 var(--kv-space-2);
+	content: "\00b7";
+}
+
+.kv-footer__legal a {
+	color: #d6d3f2;
+}
+
+.kv-footer__legal a:hover {
+	color: var(--kv-white);
+}
+
+.kv-sr-only {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}
+
+@media (min-width: 992px) {
+	.kv-footer__inner {
+		padding: var(--kv-space-7) var(--kv-space-7) var(--kv-space-5);
+	}
+
+	.kv-footer__grid {
+		gap: var(--kv-space-5) var(--kv-space-7);
+		grid-template-columns: 1.25fr 1.1fr .85fr 1.3fr;
+		grid-template-areas:
+			"brand contact web newsletter"
+			"brand contact web social";
+		align-items: start;
+	}
+
+	.kv-footer__brand { grid-area: brand; }
+	.kv-footer__contact { grid-area: contact; }
+	.kv-footer__web { grid-area: web; }
+	.kv-footer__newsletter { grid-area: newsletter; }
+	.kv-footer__social { grid-area: social; margin-top: var(--kv-space-3); }
+
+	.kv-footer__logo img {
+		width: 260px;
+	}
+
+	.kv-footer__links {
+		display: block;
+	}
+
+	.kv-footer__links .kv-lang-en {
+		margin-top: var(--kv-space-2);
+	}
+
+	.kv-footer__legal {
+		display: flex;
+		flex-wrap: wrap;
+		gap: var(--kv-space-1) var(--kv-space-5);
+	}
+
+	.kv-footer__legal li + li::before {
+		display: none;
+	}
+}
