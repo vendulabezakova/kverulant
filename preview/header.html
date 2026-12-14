@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="stylesheet" href="../design/fonts/fonts.css"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Náhled hlavičky</title>
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/buttons.css">
+<link rel="stylesheet" href="../assets/css/header.css">
+<style>body{margin:0;font-family:var(--kv-font);color:var(--kv-text)}main{max-width:1000px;margin:0 auto;padding:32px}main p{height:360px;background:var(--kv-bg-section);padding:16px}</style>
+</head><body>
+<!-- Značky odpovídají tomu, co vytvoří header.php a KV_Nav_Walker. Menu je ukázkové. -->
+<header id="kv-header" class="kv-header"><div class="kv-header__bar"><div class="kv-header__inner">
+<a class="kv-header__logo" href="#"><img src="../design/prototypes/logo.png" height="52" alt="Kverulant.org"></a>
+<button type="button" class="kv-header__toggle" aria-expanded="false" aria-controls="kv-nav" aria-label="Menu"><span></span></button>
+<nav id="kv-nav" class="kv-nav" aria-label="Hlavní menu">
+<ul class="kv-nav__list">
+<li class="kv-nav__item kv-nav__item--sub"><button type="button" class="kv-nav__link kv-nav__toggle" aria-expanded="false">Kauzy</button><ul class="kv-nav__sub"><li class="kv-nav__subitem"><a class="kv-nav__sublink kv-nav__sublink--all" href="#">Kauzy</a></li><li class="kv-nav__subitem"><a class="kv-nav__sublink" href="#">Aktuální</a></li><li class="kv-nav__subitem"><a class="kv-nav__sublink" href="#">Dokončené</a></li></ul></li>
+<li class="kv-nav__item"><a class="kv-nav__link" href="#">Aktuality</a></li>
+<li class="kv-nav__item kv-nav__item--sub"><button type="button" class="kv-nav__link kv-nav__toggle" aria-expanded="false">O nás</button><ul class="kv-nav__sub"><li class="kv-nav__subitem"><a class="kv-nav__sublink kv-nav__sublink--all" href="#">O nás</a></li><li class="kv-nav__subitem"><a class="kv-nav__sublink" href="#">Jak pracujeme</a></li><li class="kv-nav__subitem"><a class="kv-nav__sublink" href="#">Kontakt</a></li></ul></li>
+<li class="kv-nav__item kv-nav__item--sub"><button type="button" class="kv-nav__link kv-nav__toggle" aria-expanded="false">Zapojte se</button><ul class="kv-nav__sub"><li class="kv-nav__subitem"><a class="kv-nav__sublink kv-nav__sublink--all" href="#">Zapojte se</a></li><li class="kv-nav__subitem"><a class="kv-nav__sublink" href="#">Občasník</a></li><li class="kv-nav__subitem"><a class="kv-nav__sublink" href="#">E-shop</a></li></ul></li>
+</ul>
+<a class="kv-btn kv-btn--donate" href="#">Darovat</a>
+</nav></div></div></header>
+<div class="kv-float-donate"><a class="kv-btn kv-btn--donate" href="#">Darovat</a></div>
+<a id="kv-top" class="kv-top" href="#" aria-label="Nahoru"></a>
+<main><p>Obsah 1</p><p>Obsah 2</p><p>Obsah 3</p><p>Obsah 4</p></main>
+<script src="../assets/js/header.js"></script>
+</body></html>

@@ -14,3 +14,6 @@ Redesign kverulant.org jako child theme nad rodičovskou šablonou `kverulant` (
 
 ## Náhled pro klienta (GitHub Pages)
 Úvodní stránka `index.html` odkazuje na prototypy a náhledy komponent. Stránky mají `noindex`, aby se neobjevily ve vyhledávání. Do šablony se `design/`, `preview/` ani `index.html` při nasazení nenahrávají.
+
+## Hlavička
+`header.php` přepisuje hlavičku rodiče. Zachovává to, co rodič potřebuje (`wp_head`, `body_class`, otevřené `#wrapper` a `#content`, cookie lišta, jQuery, reklamní zóna), a mění jen samotnou hlavičku. Menu se bere z lokace `primary` (Vzhled → Menu), vykresluje ho `KV_Nav_Walker` ze `inc/`. Plovoucí sociální sítě a původní banner k daru a tlačítko Nahoru jsou nahrazené novými (`kv-float-donate`, `kv-top`).

@@ -1,0 +1,5 @@
+/* Základ: bez „gumového“ posouvání za okraj stránky na mobilu (overscroll). */
+html,
+body {
+	overscroll-behavior-y: none;
+}
