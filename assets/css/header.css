@@ -33,10 +33,12 @@
 	flex: none;
 }
 
-.kv-header__logo img {
+/* !important: rodič má `.page img { height: auto !important }` (body má na stránkách třídu page),
+   které by jinak logo nechalo v původní velikosti. */
+.kv-header .kv-header__logo img {
 	display: block;
 	width: auto;
-	height: 52px;
+	height: 52px !important;
 }
 
 .kv-nav {
@@ -239,13 +241,13 @@
 		padding: 0 var(--kv-space-4);
 	}
 
-	.kv-header__logo img {
-		height: 56px;
+	.kv-header .kv-header__logo img {
+		height: 56px !important;
 		transition: height .2s;
 	}
 
 	.kv-header.is-scrolled .kv-header__logo img {
-		height: 36px;
+		height: 36px !important;
 	}
 
 	.kv-header__toggle {
