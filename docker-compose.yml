@@ -23,6 +23,10 @@ services:
       WORDPRESS_DB_PASSWORD: wordpress
       WORDPRESS_DB_NAME: wordpress
       WORDPRESS_DEBUG: "1"
+      # Chyby se zapisují do wp-content/debug.log, ale nezobrazují se přes stránku (hlášky rodiče by překážely)
+      WORDPRESS_CONFIG_EXTRA: |
+        define( 'WP_DEBUG_DISPLAY', false );
+        define( 'WP_DEBUG_LOG', true );
     volumes:
       - wp_data:/var/www/html
       # Rodičovská šablona: složka kverulant z ZIPu, uložená v ./dev/parent/kverulant (není v gitu)
