@@ -1,7 +1,11 @@
 <?php
 /**
  * Kverulant Child: načtení stylů.
- * Nejdřív styly rodiče, potom naše tokeny, aby je šlo přepsat.
+ *
+ * Rodič (kverulant) nenačítá kořenový style.css, ale css/style.css a css/extra.css
+ * (handle kverulant-style-css a kverulant-extra-css). Naše styly proto čekají na
+ * kverulant-extra-css, aby měly přednost před rodičovskými. Priorita 20 zajistí,
+ * že rodič už své styly zaregistroval.
  */
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
@@ -9,32 +13,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 add_action( 'wp_enqueue_scripts', function () {
 	$version = wp_get_theme()->get( 'Version' );
+	$base    = get_stylesheet_directory_uri() . '/assets/css/';
 
-	wp_enqueue_style(
-		'kverulant-parent',
-		get_template_directory_uri() . '/style.css',
-		array(),
-		wp_get_theme( get_template() )->get( 'Version' )
-	);
-
-	wp_enqueue_style(
-		'kverulant-tokens',
-		get_stylesheet_directory_uri() . '/assets/css/tokens.css',
-		array( 'kverulant-parent' ),
-		$version
-	);
-
-	wp_enqueue_style(
-		'kverulant-buttons',
-		get_stylesheet_directory_uri() . '/assets/css/buttons.css',
-		array( 'kverulant-tokens' ),
-		$version
-	);
-
-	wp_enqueue_style(
-		'kverulant-card',
-		get_stylesheet_directory_uri() . '/assets/css/card.css',
-		array( 'kverulant-tokens' ),
-		$version
-	);
-} );
+	wp_enqueue_style( 'kverulant-tokens', $base . 'tokens.css', array( 'kverulant-extra-css' ), $version );
+	wp_enqueue_style( 'kverulant-buttons', $base . 'buttons.css', array( 'kverulant-tokens' ), $version );
+	wp_enqueue_style( 'kverulant-card', $base . 'card.css', array( 'kverulant-tokens' ), $version );
+}, 20 );
