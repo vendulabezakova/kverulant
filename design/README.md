@@ -10,5 +10,7 @@ HTML prototypy, ze kterých mockupy vznikly. Otevřou se dvojklikem.
 - `header-footer.html`: hlavička, menu, patička (obě varianty).
 - `homepage.html`: celá homepage. Texty v hranatých závorkách jsou placeholdery, obsah dodá Kverulant.
 - `karty.html`: karty kauz.
+- `detail-kauzy.html`: detail kauzy s dlouhým perexem, jak ho dnes redaktoři píšou. Titulek a perex jsou ze skutečné kauzy, zbytek je zástupný text.
+- `detail-kauzy-kratky-perex.html`: totéž s krátkým perexem (doporučená délka). Používají `assets/css/article.css`.
 
 Fotografie `p0–p2.png` jsou zmenšené výřezy fotek z kverulant.org jen pro náhled, do šablony nepatří.
