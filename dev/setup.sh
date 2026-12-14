@@ -52,4 +52,6 @@ wp menu item add-custom "Hlavní" "Občasník" "http://localhost:8080/" --parent
 wp menu item add-custom "Hlavní" "E-shop" "http://localhost:8080/" --parent-id="$z" >/dev/null
 wp menu location assign "Hlavní" primary
 
+bash "$(dirname "$0")/setup-footer.sh"
+
 echo "Hotovo: http://localhost:8080  (admin / admin: http://localhost:8080/wp-admin)"
