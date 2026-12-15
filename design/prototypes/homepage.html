@@ -11,7 +11,7 @@ body{margin:0;font-family:'Open Sans',sans-serif;color:#1f2937;background:#fff}
 .ghost{border:2px solid #312782;color:#312782;font-weight:700;font-size:16px;height:48px;padding:0 24px;border-radius:4px;display:inline-flex;align-items:center}
 .sec{padding:64px max(48px,calc(50vw - 584px))}
 .alt{background:#f7f6fa}
-h2{margin:0 0 32px;font-size:26px;line-height:1.3;color:#312782;font-weight:700}
+h2{margin:0 0 32px;font-size:30px;line-height:1.3;color:#312782;font-weight:700}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:64px 48px;background:#fff}
 .hero h1{margin:0 0 16px;font-size:40px;line-height:1.2;color:#312782;font-weight:700}
 .hero p{margin:0 0 32px;font-size:18px;line-height:1.7;color:#4b5563}
@@ -44,17 +44,17 @@ html{overflow-x:clip}
 .n{padding:16px 0;border-bottom:1px solid #e5e7eb}
 .n small{display:block;font-size:14px;color:#6b7280;margin-bottom:4px}
 .n b{font-size:18px;line-height:1.4;color:#312782}
-.news2{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:start}
-.nmain{display:flex;flex-direction:column;gap:12px}
+.news2{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
+.nmain{grid-column:span 2;display:flex;flex-direction:column;gap:12px}
 .nimg{display:block;aspect-ratio:2/1;width:100%;object-fit:cover;border-radius:4px}
 .nmain small,.ns small{font-size:14px;color:#6b7280}
-.nmain h3{margin:0;font-size:26px;line-height:1.25;color:#312782}
+.nmain h3{margin:0;font-size:24px;line-height:1.25;color:#312782}
 .nmain p{margin:0;font-size:16px;line-height:1.6;color:#4b5563}
 .nside{display:flex;flex-direction:column}
 .ns{padding:26px 0;border-bottom:1px solid #d9d6e6}
 .ns:first-child{padding-top:0}
 .ns small{display:block;margin-bottom:4px}
-.ns b{display:block;font-size:19px;line-height:1.35;color:#312782;margin-bottom:8px}
+.ns b{display:block;font-size:16px;line-height:1.4;color:#312782;margin-bottom:8px}
 .succ{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .s{background:#f7f6fa;border-radius:4px;overflow:hidden;display:flex;flex-direction:column}
 .s img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
@@ -90,7 +90,7 @@ html{overflow-x:clip}
 @media (max-width:900px){.hd{height:64px;padding:0 16px}.hd img{height:40px}.nav,.hd .don{display:none}
 .ham{display:block!important;margin-left:auto;font-size:26px;color:#312782}
 .sec{padding:48px 16px}
-h2{font-size:24px;margin-bottom:24px}
+h2{font-size:26px;margin-bottom:24px}
 .hero{grid-template-columns:1fr;gap:24px;padding:32px 16px}
 .hd,.hd.is-small{height:64px;padding:0 16px}.hd img,.hd.is-small img{height:34px}
 .hero2{min-height:620px;align-items:flex-end}
@@ -100,7 +100,7 @@ h2{font-size:24px;margin-bottom:24px}
 .hero h1{font-size:30px}.hero p{font-size:17px;margin-bottom:24px}
 .btns{flex-direction:column}.btns .don,.btns .ghost{width:100%}
 .nums{grid-template-columns:1fr;gap:16px}.nums b{font-size:36px}
-.cards,.succ,.two,.news,.news2,.gift,.nl,.ft .cols{grid-template-columns:1fr}.news2{gap:24px}.nmain h3{font-size:22px}
+.cards,.succ,.two,.news,.news2,.gift,.nl,.ft .cols{grid-template-columns:1fr}.news2{gap:24px}.nmain{grid-column:auto}.nmain h3{font-size:22px}
 .cards{gap:0}.c{padding:24px 0;border-bottom:1px solid #e5e7eb}
 .gift{padding:24px;gap:24px}.chips{display:grid;grid-template-columns:1fr 1fr}
 .ft{padding:32px 16px}.ft .cols{gap:24px}
@@ -122,7 +122,7 @@ h2{font-size:24px;margin-bottom:24px}
 <div class="center"><span class="btn">Zobrazit vše</span></div></section>
 
 <section class="sec alt" id="s4"><h2>Aktuality</h2><div class="news2">
-<div class="nmain"><img class="nimg" src="aktualita-diag-human.jpg" alt="Hromady spisů na stole a dopis s razítkem"><small>15. 12. 2026</small><h3>Policie odbyla kauzu Diag Human jedinou stránkou. Kverulant žádá dozor státního zástupce</h3><p class="todo">[Perex: 1 až 3 věty, které shrnují, o čem článek je.]</p><span class="more">Přečíst →</span></div>
+<div class="nmain"><img class="nimg" src="aktualita-diag-human.jpg" alt="Hromady spisů na stole a dopis s razítkem"><small>15. 12. 2026</small><h3>Policie odbyla kauzu Diag Human jedinou stránkou. Kverulant žádá dozor státního zástupce</h3><p>Kverulant v září podal trestní oznámení kvůli nezákonným zásahům státu do soukromoprávního sporu se společností Diag Human. Opřel ho o konečný nález mezinárodního tribunálu, sedm popsaných skutků a desítky listin. Národní centrála proti organizovanému zločinu to celé vyřídila jednostránkovým přípisem bez jediného argumentu.</p><span class="more">Přečíst →</span></div>
 <div class="nside">
 <div class="ns"><small>14. 12. 2026</small><b>Praha 6 potrestala Okamuru za nepřiznaný dům v majetkovém přiznání a teď vyslýchá ty, kdo se do něj dívali</b><span class="more">Přečíst →</span></div>
 <div class="ns"><small>11. 12. 2026</small><b>Nový zákon, staré díry: voliči neznají účty komunálních kampaní a dohled přichází pozdě</b><span class="more">Přečíst →</span></div>
