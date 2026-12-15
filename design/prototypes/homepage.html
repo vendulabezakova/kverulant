@@ -1,12 +1,15 @@
 <!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><link rel="stylesheet" href="../fonts/fonts.css"><style>
 *{box-sizing:border-box}
-body{margin:0 auto;font-family:'Open Sans',sans-serif;color:#1f2937;background:#fff;max-width:1264px}
-.hd{height:80px;display:flex;align-items:center;padding:0 48px;gap:40px;border-bottom:1px solid #e5e7eb;background:#fff}
-.hd img{height:52px}
-.nav{display:flex;gap:32px;font-weight:600;font-size:16px;flex:1;justify-content:flex-end}
+body{margin:0;font-family:'Open Sans',sans-serif;color:#1f2937;background:#fff}
+.hd{position:sticky;top:0;z-index:50;height:100px;display:flex;align-items:center;padding:0 max(48px,calc(50vw - 584px));gap:40px;border-bottom:1px solid #e5e7eb;background:#fff;transition:height .25s ease,box-shadow .25s ease}
+.hd img{height:64px;transition:height .25s ease}
+.nav{display:flex;gap:32px;font-weight:600;font-size:18px;flex:1;justify-content:flex-end;transition:font-size .25s ease}
+.hd.is-small{height:68px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.hd.is-small img{height:44px}
+.hd.is-small .nav{font-size:16px}
 .don{background:#ee1718;color:#fff;font-weight:700;font-size:19px;height:48px;padding:0 28px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center}
 .ghost{border:2px solid #312782;color:#312782;font-weight:700;font-size:16px;height:48px;padding:0 24px;border-radius:4px;display:inline-flex;align-items:center}
-.sec{padding:64px 48px}
+.sec{padding:64px max(48px,calc(50vw - 584px))}
 .alt{background:#f7f6fa}
 h2{margin:0 0 32px;font-size:26px;line-height:1.3;color:#312782;font-weight:700}
 .hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:64px 48px;background:#fff}
@@ -16,20 +19,15 @@ h2{margin:0 0 32px;font-size:26px;line-height:1.3;color:#312782;font-weight:700}
 .ph{background:linear-gradient(135deg,#efeef5,#e0def0);border-radius:4px;display:flex;align-items:center;justify-content:center;color:#6b7280;font-size:14px;text-align:center;padding:16px}
 .todo{color:#6b7280;font-style:italic}
 html{overflow-x:clip}
-.hero2{position:relative;width:100vw;margin-left:calc(50% - 50vw);min-height:540px;display:flex;align-items:center;background:#312782 url("razima-hero-siroka.jpg") 65% 18%/cover no-repeat;color:#fff}
-.hero2::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(33,26,92,.92) 0%,rgba(49,39,130,.78) 38%,rgba(49,39,130,0) 68%)}
-.hero2-in{position:relative;width:100%;max-width:1264px;margin:0 auto;padding:64px 48px}
+.hero2{position:relative;min-height:640px;display:flex;align-items:center;background:#211a5c;color:#fff;overflow:hidden}
+.hero2::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:min(100%,1920px);transform:translateX(-50%);z-index:0;background:linear-gradient(90deg,rgba(33,26,92,.92) 0%,rgba(49,39,130,.78) 38%,rgba(49,39,130,0) 68%),url("razima-hero-siroka.jpg") no-repeat;background-size:100% 100%,cover;background-position:0 0,65% calc(40px - 0.0555*min(100vw,1920px))}
+@media (min-width:1921px){.hero2::after{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%)}}
+.hero2-in{position:relative;z-index:2;width:100%;max-width:1264px;margin:0 auto;padding:64px 48px}
 .hero2 h1{margin:0 0 16px;max-width:560px;font-size:44px;line-height:1.15;color:#fff;font-weight:700}
 .hero2 p{margin:0 0 32px;max-width:520px;font-size:18px;line-height:1.7;color:#fff}
 .hero2 .todo{color:#e5e3f7}
 .hero2 .ghost{border-color:#fff;color:#fff}
-.hero2-cap{position:absolute;right:max(16px,calc(50% - 616px));bottom:12px;font-size:14px;font-weight:600;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.85)}
-.hp{margin:0}
-.hp img{display:block;width:100%;height:420px;object-fit:cover;object-position:50% 42%;border-radius:4px}
-.hp figcaption{margin-top:8px;font-size:14px;color:#4b5563}
-.latest{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:20px 48px;background:#f7f6fa;border-top:1px solid #e5e7eb;border-bottom:1px solid #e5e7eb}
-.latest small{display:block;font-size:14px;color:#6b7280;margin-bottom:2px}
-.latest b{font-size:20px;line-height:1.3;color:#312782}
+.hero2-cap{z-index:2;position:absolute;right:max(16px,calc(50% - 616px));bottom:12px;font-size:14px;font-weight:600;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.85)}
 .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
 .nums-note{margin:24px 0 0;text-align:center;font-size:13px;color:#6b7280}
 .nums b{display:block;font-size:44px;line-height:1.2;color:#312782}
@@ -68,7 +66,7 @@ html{overflow-x:clip}
 .z{border:1px solid #e5e7eb;border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:12px;background:#fff}
 .z h3{margin:0;font-size:20px;color:#312782}
 .z p{margin:0;font-size:15px;line-height:1.6;color:#4b5563}
-.ft{background:#312782;color:#fff;padding:48px;font-size:15px;line-height:1.8}
+.ft{background:#312782;color:#fff;padding:48px max(48px,calc(50vw - 584px));font-size:15px;line-height:1.8}
 .ft .cols{display:grid;grid-template-columns:1.2fr 1fr 1.4fr;gap:48px}
 .ft h4{margin:0 0 8px;font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:#c9c5ee}
 .ft .bot{border-top:1px solid #5b52a8;margin-top:32px;padding-top:16px;font-size:13px;color:#d6d3f2;display:flex;gap:24px;flex-wrap:wrap}
@@ -80,11 +78,11 @@ html{overflow-x:clip}
 .sec{padding:48px 16px}
 h2{font-size:24px;margin-bottom:24px}
 .hero{grid-template-columns:1fr;gap:24px;padding:32px 16px}
-.hero2{min-height:620px;align-items:flex-end;background-position:68% 20%}
-.hero2::before{background:linear-gradient(0deg,rgba(33,26,92,.95) 0%,rgba(49,39,130,.8) 48%,rgba(49,39,130,0) 80%)}
+.hd,.hd.is-small{height:64px;padding:0 16px}.hd img,.hd.is-small img{height:40px}
+.hero2{min-height:620px;align-items:flex-end}
+.hero2::after{width:100%;background:linear-gradient(0deg,rgba(33,26,92,.95) 0%,rgba(49,39,130,.8) 48%,rgba(49,39,130,0) 80%),url("razima-hero-siroka.jpg") 68% 20%/cover no-repeat}
 .hero2-in{padding:32px 16px 40px}.hero2 h1{font-size:30px}.hero2 p{font-size:17px;margin-bottom:24px}
 .hero2-cap{display:none}
-.hp img{height:auto;aspect-ratio:4/5;object-position:50% 20%}.latest{padding:16px;flex-direction:column;align-items:flex-start;gap:8px}
 .hero h1{font-size:30px}.hero p{font-size:17px;margin-bottom:24px}
 .btns{flex-direction:column}.btns .don,.btns .ghost{width:100%}
 .nums{grid-template-columns:1fr;gap:16px}.nums b{font-size:36px}
@@ -100,8 +98,6 @@ h2{font-size:24px;margin-bottom:24px}
 <div class="hd"><img src="logo.png" alt="Kverulant.org"><div class="nav"><span>Kauzy</span><span>Aktuality</span><span>O nás</span><span>Zapojte se</span></div><span class="don">Darovat</span><span class="ham">☰</span></div>
 
 <section class="hero2" id="s1"><div class="hero2-in"><h1>Když s veřejností mocní nehrají fér, bráníme ji</h1><p class="todo">[Stávající úvodní text: kdo jsme, od roku 2009]</p><div class="btns"><span class="don">Darovat</span><span class="ghost">Aktuální kauzy</span></div></div><span class="hero2-cap">Vojtěch Razima, <span class="todo">[funkce]</span></span></section>
-
-<section class="latest" id="s1b"><div><small>Nejnovější aktualita · <span class="todo">[datum]</span></small><b class="todo">[Název nejnovějšího článku]</b></div><span class="more">Přečíst →</span></section>
 
 <section class="sec alt" id="s2"><div class="nums"><div><b>2009</b><span>rok založení</span></div><div><b>72&nbsp;%</b><span>průměrná úspěšnost<br>uzavřených kauz</span></div><div><b>6&nbsp;000+</b><span>dárců</span></div></div><p class="nums-note">Stav k 31. 12. 2025</p></section>
 
@@ -131,4 +127,5 @@ h2{font-size:24px;margin-bottom:24px}
 <footer class="ft"><div class="cols"><div><h4>Kverulant.org o.p.s.</h4>Pražská 1148, Praha 10, 102 00<br>info@kverulant.org<br>IČO 28925165 · Výpis z rejstříku</div><div><h4>Web</h4>Kauzy · Aktuality · O nás · Zapojte se · Aprílové vtipy · About Kverulant</div><div><h4>Sledujte nás</h4><span class="ic"></span><span class="ic"></span><span class="ic"></span><span class="ic"></span><span class="ic"></span><span class="ic"></span></div></div>
 <div class="bot"><span>© Kverulant.org o.p.s.</span><span>Ochrana údajů</span><span>Archiv Národní knihovny</span><span>Síť k ochraně demokracie</span></div></footer>
 <div class="bar"><span class="don">Darovat</span></div>
+<script>(function(){var h=document.querySelector(".hd");function f(){h.classList.toggle("is-small",window.scrollY>24)}f();window.addEventListener("scroll",f,{passive:true})})();</script>
 </body></html>
