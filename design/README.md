@@ -13,4 +13,4 @@ HTML prototypy, ze kterých mockupy vznikly. Otevřou se dvojklikem.
 - `detail-kauzy.html`: detail kauzy s dlouhým perexem, jak ho dnes redaktoři píšou. Titulek a perex jsou ze skutečné kauzy, zbytek je zástupný text.
 - `detail-kauzy-kratky-perex.html`: totéž s krátkým perexem (doporučená délka). Používají `assets/css/article.css`.
 
-Fotografie `p0–p2.png` jsou zmenšené výřezy fotek z kverulant.org jen pro náhled, do šablony nepatří.
+Fotografie `p0–p2.png` a `razima-hero-siroka.jpg` jsou veřejně dostupné fotky z webu Kverulantu, jen pro náhled prototypů. Do šablony nepatří a nahradí je kvalitnější fotky od Kverulantu.
