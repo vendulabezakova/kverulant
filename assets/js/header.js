@@ -52,7 +52,10 @@
 	var ticking = false;
 	function onScroll() {
 		var y = window.pageYOffset || document.documentElement.scrollTop;
-		header.classList.toggle( 'is-scrolled', y > 24 );
+		// Hystereze: zmenší se po 60 px, zvětší až pod 8 px, aby lišta u vrcholu neblikala.
+		var small = header.classList.contains( 'is-scrolled' );
+		if ( ! small && y > 60 ) { header.classList.add( 'is-scrolled' ); }
+		else if ( small && y < 8 ) { header.classList.remove( 'is-scrolled' ); }
 		if ( top ) { top.classList.toggle( 'is-visible', y > 400 ); }
 		ticking = false;
 	}
