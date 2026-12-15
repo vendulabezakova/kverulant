@@ -12,7 +12,7 @@ wp theme mod set kverulant_logo "$site/wp-content/themes/kverulant-child/design/
 # Menu Patička (sloupec Web). „About Kverulant“ má třídu kv-lang-en → vlajka a lang="en".
 wp menu delete "Patička" >/dev/null 2>&1 || true
 wp menu create "Patička"
-for t in "Kauzy" "Aktuality" "O nás" "Zapojte se" "Aprílové vtipy"; do
+for t in "Kauzy" "Aktuality" "O nás" "E-shop" "Aprílové vtipy"; do
   wp menu item add-custom "Patička" "$t" "$site/" >/dev/null
 done
 wp menu item add-custom "Patička" "About Kverulant" "$site/" --classes=kv-lang-en >/dev/null
