@@ -31,7 +31,7 @@ html{overflow-x:clip}
 .hero2-cap{z-index:2;position:absolute;right:max(16px,calc(50% - 616px));bottom:12px;font-size:14px;font-weight:600;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.85)}
 .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
 .nums-note{margin:24px 0 0;text-align:center;font-size:13px;color:#6b7280}
-.nums b{display:block;font-size:44px;line-height:1.2;color:#312782}
+.nums b{font-variant-numeric:tabular-nums;display:block;font-size:44px;line-height:1.2;color:#312782}
 .nums span{font-size:16px;color:#4b5563}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .c{display:flex;flex-direction:column;gap:12px}
@@ -69,6 +69,7 @@ html{overflow-x:clip}
 .seg{display:flex;border:2px solid #312782;border-radius:4px;overflow:hidden;margin-bottom:16px}
 .seg span{flex:1;text-align:center;height:44px;line-height:40px;font-weight:700;color:#312782}
 .seg .on{background:#312782;color:#fff}
+.chips .on{background:#312782;color:#fff}
 .chips{display:flex;gap:12px;margin-bottom:16px}
 .chips span{flex:1;height:44px;border:2px solid #312782;border-radius:4px;display:flex;align-items:center;justify-content:center;font-weight:700;color:#312782;background:#fff;font-size:15px}
 .gift .don{width:100%}
@@ -88,13 +89,17 @@ html{overflow-x:clip}
 .ic{display:inline-block;width:40px;height:40px;border-radius:50%;background:#fff;margin-right:8px}
 /* mobil */
 .logos{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:24px}.logos span{height:96px;background:#fff;border:1px solid #e5e7eb;border-radius:4px;display:flex;align-items:center;justify-content:center;padding:16px}.logos img{max-width:100%;max-height:100%;object-fit:contain}
-.ft a,.ft span.l{color:#fff;font-size:15px;line-height:2;display:block}.ft p{margin:0 0 12px;font-size:15px;line-height:1.6;color:#e5e3f7}
+.ft a,.ft span.l{color:#fff;font-size:15px;line-height:2;display:block}
+.ft a.il{display:inline;line-height:inherit;text-decoration:underline;text-underline-offset:3px}
+.ft .bot a{display:inline;font-size:13px;line-height:inherit;color:#d6d3f2}
+.ft .bot a:hover{color:#fff}
+.ft .consent{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:13px;line-height:1.5;color:#d6d3f2}.ft .consent input{margin-top:3px;accent-color:#ee1718;width:16px;height:16px;flex:none}.ft p{margin:0 0 12px;font-size:15px;line-height:1.6;color:#e5e3f7}
 .ft .cols{grid-template-columns:1.25fr 1.1fr .85fr 1.3fr;gap:24px 48px}.ft .nl{display:flex;gap:8px;margin-top:4px}.ft .nl .in{flex:1;height:44px;background:#fff;border:0;border-radius:4px;color:#6b7280;padding:0 14px;display:flex;align-items:center;font-size:15px}.ft .nl .b{height:44px;padding:0 20px;background:#fff;color:#312782;font-weight:700;border-radius:4px;display:flex;align-items:center;font-size:16px}
 .ft .c2 span.l{line-height:1.75}.ft .icons{display:flex;gap:12px;margin-top:4px}.ft .ic{width:40px;height:40px;border-radius:50%;background:#fff;display:inline-flex;align-items:center;justify-content:center;margin:0}
 .nav{align-self:stretch;align-items:stretch}.nv{position:relative;display:flex;align-items:center}.nv a,.nvb{color:inherit;font:inherit;font-weight:600;text-decoration:none}.nvb{background:none;border:0;padding:0;cursor:pointer;display:inline-flex;align-items:center}
 .car{font-size:12px;margin-left:6px;color:#6b7280}
 .dd{position:absolute;top:100%;right:0;background:#fff;border:1px solid #e5e7eb;border-radius:4px;box-shadow:0 8px 24px rgba(31,41,55,.08);min-width:240px;padding:8px 0;z-index:60}
-.nv:first-child .dd{left:0;right:auto}.dd[hidden]{display:none}.dd a{display:flex;align-items:center;height:44px;padding:0 20px;font-size:16px;font-weight:400;color:#1f2937}.dd a:hover{background:#f7f6fa}.dd .top{font-weight:700;color:#312782;border-bottom:1px solid #e5e7eb;margin-bottom:4px;height:48px}
+.nv:first-child .dd{left:0;right:auto}.dd[hidden]{display:none}.dd a{display:flex;align-items:center;height:44px;padding:0 20px;font-size:16px;font-weight:400;color:#1f2937}.dd a:hover{background:#e9e6f6}.dd .top{font-weight:700;color:#312782;border-bottom:1px solid #e5e7eb;margin-bottom:4px;height:48px}
 .nvb[aria-expanded=true],.nvb:hover{color:#312782}.nvb:focus-visible,.nv a:focus-visible,.dd a:focus-visible,.ham:focus-visible,.ab:focus-visible{outline:3px solid #312782;outline-offset:2px}
 .ham{background:none;border:0;cursor:pointer;padding:0}.mp{display:none}
 @media (max-width:900px){.mp{position:fixed;top:64px;left:0;right:0;bottom:0;background:#fff;z-index:49;overflow:auto;padding:0 16px}.mp[hidden]{display:none}.mp:not([hidden]){display:block}
@@ -123,8 +128,8 @@ h2{font-size:26px;margin-bottom:24px}
 .bar .don{width:100%}}
 .ham{display:none}
 /* Chování po najetí myší (jen zařízení s myší; odkazy zatím nevedou nikam) */
-.don,.ghost,.btn,.more,.c,.s,.nmain,.ns,.z,.chips span,.ft a,.ft span.l,.ft .ic,.nv>a,.dd a,.ab{cursor:pointer}
-.don,.ghost,.btn,.chips span,.z,.ft .ic{transition:background-color .15s ease,color .15s ease,border-color .15s ease}
+.seg span,.don,.ghost,.btn,.more,.c,.s,.nmain,.ns,.z,.chips span,.ft a,.ft .ic,.nv>a,.dd a,.ab{cursor:pointer}
+.seg span,.don,.ghost,.btn,.chips span,.z,.ft .ic{transition:background-color .15s ease,color .15s ease,border-color .15s ease}
 .don:focus-visible,.ghost:focus-visible,.btn:focus-visible{outline:3px solid #312782;outline-offset:2px}
 @media (hover:hover){
 .don:hover{background:#c80f10}
@@ -134,9 +139,10 @@ h2{font-size:26px;margin-bottom:24px}
 .c:hover h3,.s:hover h3,.nmain:hover h3,.ns:hover b{text-decoration:underline;text-underline-offset:3px}
 .c:hover .more,.s:hover .more,.nmain:hover .more,.ns:hover .more{color:#ee1718}.c:hover .ar,.s:hover .ar,.nmain:hover .ar,.ns:hover .ar{transform:translateX(4px)}
 .z:hover{border-color:#312782}
-.chips span:hover{background:#efeef5}
+.chips span:not(.on):hover{background:#efeef5}
+.seg span:not(.on):hover{background:#efeef5}
 .nv>a:hover{color:#312782}
-.ft a:hover,.ft span.l:hover{text-decoration:underline;text-underline-offset:3px}
+.ft a:hover{text-decoration:underline;text-underline-offset:3px}
 .ft .ic:hover{background:#e5e3f7}
 }
 </style></head><body id="b">
@@ -145,7 +151,7 @@ h2{font-size:26px;margin-bottom:24px}
 
 <section class="hero2" id="s1"><div class="hero2-in"><h1>Když s veřejností mocní nehrají fér, bráníme ji</h1><p>Od roku 2009 odhalujeme korupci, zastavujeme plýtvání veřejnými penězi a tlačíme na úřady, aby měřily všem stejně.</p><div class="btns"><span class="don">Darovat</span><span class="ghost">Aktuální kauzy</span></div></div><span class="hero2-cap">Vojtěch Razima, zakladatel</span></section>
 
-<section class="sec alt" id="s2" style="padding-top:38px;padding-bottom:38px"><div class="nums"><div><b>2009</b><span>rok založení</span></div><div><b>72&nbsp;%</b><span>průměrná úspěšnost<br>uzavřených kauz</span></div><div><b>6&nbsp;000+</b><span>dárců</span></div></div><p class="nums-note">Stav k 31. 12. 2025</p></section>
+<section class="sec alt" id="s2" style="padding-top:38px;padding-bottom:38px"><div class="nums"><div><b>2009</b><span>rok založení</span></div><div><b data-to="72" data-suf="&nbsp;%">72&nbsp;%</b><span>průměrná úspěšnost<br>uzavřených kauz</span></div><div><b data-to="6000" data-suf="+">6&nbsp;000+</b><span>dárců</span></div></div><p class="nums-note">Stav k 31. 12. 2025</p></section>
 
 <section class="sec" id="s3"><h2>Aktuální kauzy</h2><div class="cards">
 <div class="c"><img src="p0.png"><h3>Stát organizuje plošné šmírování</h3><p>Plošný sběr dat o našich hovorech, zprávách a pohybu je podle dvou soudů nezákonný. Přesto pokračuje, a tak chystáme žalobu.</p><span class="more">Přečíst <span class="ar">→</span></span></div>
@@ -167,16 +173,17 @@ h2{font-size:26px;margin-bottom:24px}
 
 <section class="sec" id="s6" style="padding-top:0"><div class="gift"><div><h2>Podpořte Kverulant.org</h2><p>Od roku 2009 odhalujeme korupci, zastavujeme plýtvání veřejnými penězi a tlačíme na úřady, aby měřily všem stejně. Nebereme peníze od státu – naši nezávislost drží firmy a lidé, kterým záleží na prostředí, ve kterém podnikají i žijí.</p></div><div><div class="seg"><span class="on">Měsíčně</span><span>Jednorázově</span></div><div class="chips"><span>200 Kč</span><span>500 Kč</span><span>1 000 Kč</span><span>Jiná částka</span></div><span class="don">Darovat</span><p style="font-size:13px;margin:10px 0 0;line-height:1.5;color:#6b7280">Po kliknutí vás přesměrujeme na Darujme.cz, kde platbu zpracují.</p></div></div></section>
 
-<section class="sec alt" id="s8"><h2>Kverulanta podporují</h2><div class="logos"><span><img src="loga/jablotron.png" alt="Jablotron"></span><span><img src="loga/czc.png" alt="CZC.cz"></span><span><img src="loga/alza.png" alt="Alza.cz"></span><span><img src="loga/google-grants.png" alt="Google Grants"></span><span><img src="loga/nadace-partnerstvi.png" alt="Nadace Partnerství"></span><span><img src="loga/fair-trade-centrum.png" alt="Fair Trade Centrum"></span></div><div class="center"><span class="btn">Všichni dárci</span></div></section>
+<section class="sec" id="s8"><h2>Kverulanta podporují</h2><div class="logos"><span><img src="loga/jablotron.png" alt="Jablotron"></span><span><img src="loga/czc.png" alt="CZC.cz"></span><span><img src="loga/alza.png" alt="Alza.cz"></span><span><img src="loga/google-grants.png" alt="Google Grants"></span><span><img src="loga/nadace-partnerstvi.png" alt="Nadace Partnerství"></span><span><img src="loga/fair-trade-centrum.png" alt="Fair Trade Centrum"></span></div><div class="center"><span class="btn">Všichni dárci</span></div></section>
 
 <footer class="ft"><div class="cols" style="grid-template-columns:1.2fr 1.1fr .8fr 1.3fr">
    <div><div style="background:#fff;border-radius:4px;padding:12px 16px;display:inline-block;max-width:100%"><img src="logo.png" style="width:260px;max-width:100%;height:auto;display:block" alt="Kverulant.org"></div></div>
-   <div class="c2"><h4>Kontakt</h4><span class="l" style="font-size:15px;line-height:1.8">Kverulant.org o.p.s.<br>Pražská 1148, Praha 10, 102 00<br>info@kverulant.org<br>IČO 28925165 · <u>Výpis z rejstříku</u></span></div>
+   <div class="c2"><h4>Kontakt</h4><span class="l" style="font-size:15px;line-height:1.8">Kverulant.org o.p.s.<br>Pražská 1148, Praha 10, 102 00<br>info@kverulant.org<br>IČO 28925165 · <a class="il">Výpis z rejstříku</a></span></div>
    <div><h4>Web</h4><a>Kauzy</a><a>Aktuality</a><a>O nás</a><a>E-shop</a><a>Aprílové vtipy</a><a lang="en" style="margin-top:8px"><svg viewBox="0 0 60 30" width="24" height="12" style="vertical-align:-1px;margin-right:8px;border-radius:2px" aria-hidden="true"><clipPath id="t"><path d="M30 15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0 0v30h60v-30z" fill="#012169"/><path d="M0 0l60 30m0-30l-60 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30l-60 30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30m-30-15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30m-30-15h60" stroke="#C8102E" stroke-width="6"/></svg>About Kverulant</a></div>
    <div><h4>Newsletter</h4><p>Chcete dostávat informace o nejdůležitějších kauzách?</p><div class="nl"><div class="in">váš@email.cz</div><div class="b">Odebírat</div></div>
+    <label class="consent"><input type="checkbox"><span>Souhlasím se zpracováním osobních údajů pro zasílání newsletteru. <a class="il">Ochrana údajů</a></span></label>
     <h4 style="margin-top:28px">Sítě</h4><div class="icons"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><text x="12" y="19" text-anchor="middle" font-family="Open Sans" font-weight="700" font-size="20" fill="#312782" stroke="none">f</text></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5L5 19"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3.5"/><path d="M10 9.5v5l4.5-2.5z" fill="#312782"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="#312782"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><text x="12" y="18" text-anchor="middle" font-family="Open Sans" font-weight="700" font-size="14" fill="#312782" stroke="none">in</text></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4M9 21h6"/></svg></span></div></div>
   </div>
-  <div class="bot"><span>© Kverulant.org o.p.s.</span><span>Ochrana údajů</span><span>Výroční zprávy a další informace</span><span>Archiv Národní knihovny</span><span>Síť k ochraně demokracie</span></div></footer>
+  <div class="bot"><span>© Kverulant.org o.p.s.</span><a>Ochrana údajů</a><a>Výroční zprávy a další informace</a><a>Archiv Národní knihovny</a><a>Síť k ochraně demokracie</a><a>Nastavení cookies</a></div></footer>
 <div class="bar"><span class="don">Darovat</span></div>
 <script>(function(){var h=document.querySelector(".hd");function f(){var y=window.scrollY,s=h.classList.contains("is-small");if(!s&&y>60)h.classList.add("is-small");else if(s&&y<8)h.classList.remove("is-small")}f();window.addEventListener("scroll",f,{passive:true})})();</script>
 <script>(function(){var nv=document.querySelectorAll(".nvb"),h=document.getElementById("ham"),mp=document.getElementById("mp");
@@ -185,4 +192,14 @@ nv.forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation(
 document.addEventListener("click",closeAll);document.addEventListener("keydown",function(e){if(e.key==="Escape")closeAll()});
 h.addEventListener("click",function(){var o=h.getAttribute("aria-expanded")==="true";h.setAttribute("aria-expanded",String(!o));mp.hidden=o;h.textContent=o?"☰":"✕"});
 mp.querySelectorAll("button.ab").forEach(function(b){b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));b.nextElementSibling.hidden=o})})})();</script>
+<script>(function(){
+var seg=document.querySelectorAll(".seg span");seg.forEach(function(o){o.addEventListener("click",function(){seg.forEach(function(x){x.classList.remove("on")});o.classList.add("on")})});
+var ch=document.querySelectorAll(".chips span");ch.forEach(function(o){o.addEventListener("click",function(){ch.forEach(function(x){x.classList.remove("on")});o.classList.add("on")})});
+var nums=document.querySelectorAll(".nums b[data-to]");
+if(!nums.length||!("IntersectionObserver" in window)||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+function run(el){var to=+el.dataset.to,suf=el.dataset.suf||"",t0=null,d=1200;
+function step(t){if(t0===null)t0=t;var p=Math.min((t-t0)/d,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(to*e).toLocaleString("cs-CZ")+suf;if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);run(x.target)}})},{threshold:.6});
+nums.forEach(function(n){io.observe(n)})})();</script>
 </body></html>
