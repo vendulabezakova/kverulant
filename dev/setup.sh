@@ -48,10 +48,8 @@ wp menu item add-custom "Hlavní" "Aktuality" "http://localhost:8080/" >/dev/nul
 o=$(wp menu item add-custom "Hlavní" "O nás" "#" --porcelain)
 wp menu item add-custom "Hlavní" "O Kverulantovi" "http://localhost:8080/" --parent-id="$o" >/dev/null
 wp menu item add-custom "Hlavní" "Kverulantovi dárci" "http://localhost:8080/" --parent-id="$o" >/dev/null
+wp menu item add-custom "Hlavní" "Občasník" "http://localhost:8080/" --parent-id="$o" >/dev/null
 wp menu item add-custom "Hlavní" "Kontakt" "http://localhost:8080/" --parent-id="$o" >/dev/null
-z=$(wp menu item add-custom "Hlavní" "Zapojte se" "#" --porcelain)
-wp menu item add-custom "Hlavní" "Občasník" "http://localhost:8080/" --parent-id="$z" >/dev/null
-wp menu item add-custom "Hlavní" "E-shop" "http://localhost:8080/" --parent-id="$z" >/dev/null
 wp menu location assign "Hlavní" primary
 
 bash "$(dirname "$0")/setup-footer.sh"
