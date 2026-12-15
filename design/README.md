@@ -14,3 +14,5 @@ HTML prototypy, ze kterých mockupy vznikly. Otevřou se dvojklikem.
 - `detail-kauzy-kratky-perex.html`: totéž s krátkým perexem (doporučená délka). Používají `assets/css/article.css`.
 
 Fotografie `p0–p2.png` a `razima-hero-siroka.jpg` jsou veřejně dostupné fotky z webu Kverulantu, jen pro náhled prototypů. Do šablony nepatří a nahradí je kvalitnější fotky od Kverulantu.
+
+Loga ve složce `design/prototypes/loga/` jsou ochranné známky jejich vlastníků (podporovatelé Kverulantu), použitá jen jako ukázka v prototypu. Finální výběr log a souhlas s jejich použitím na homepage určí Kverulant.
