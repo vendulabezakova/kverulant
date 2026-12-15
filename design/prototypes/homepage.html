@@ -44,6 +44,17 @@ html{overflow-x:clip}
 .n{padding:16px 0;border-bottom:1px solid #e5e7eb}
 .n small{display:block;font-size:14px;color:#6b7280;margin-bottom:4px}
 .n b{font-size:18px;line-height:1.4;color:#312782}
+.news2{display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:start}
+.nmain{display:flex;flex-direction:column;gap:12px}
+.nimg{aspect-ratio:2/1;width:100%;border-radius:4px}
+.nmain small,.ns small{font-size:14px;color:#6b7280}
+.nmain h3{margin:0;font-size:26px;line-height:1.25;color:#312782}
+.nmain p{margin:0;font-size:16px;line-height:1.6;color:#4b5563}
+.nside{display:flex;flex-direction:column}
+.ns{padding:26px 0;border-bottom:1px solid #d9d6e6}
+.ns:first-child{padding-top:0}
+.ns small{display:block;margin-bottom:4px}
+.ns b{font-size:20px;line-height:1.35;color:#312782}
 .succ{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .s{background:#fff;border-radius:4px;padding:24px}
 .s h3{margin:0 0 8px;font-size:20px;color:#312782}
@@ -86,7 +97,7 @@ h2{font-size:24px;margin-bottom:24px}
 .hero h1{font-size:30px}.hero p{font-size:17px;margin-bottom:24px}
 .btns{flex-direction:column}.btns .don,.btns .ghost{width:100%}
 .nums{grid-template-columns:1fr;gap:16px}.nums b{font-size:36px}
-.cards,.succ,.two,.news,.gift,.nl,.ft .cols{grid-template-columns:1fr}
+.cards,.succ,.two,.news,.news2,.gift,.nl,.ft .cols{grid-template-columns:1fr}.news2{gap:24px}.nmain h3{font-size:22px}
 .cards{gap:0}.c{padding:24px 0;border-bottom:1px solid #e5e7eb}
 .gift{padding:24px;gap:24px}.chips{display:grid;grid-template-columns:1fr 1fr}
 .ft{padding:32px 16px}.ft .cols{gap:24px}
@@ -99,7 +110,7 @@ h2{font-size:24px;margin-bottom:24px}
 
 <section class="hero2" id="s1"><div class="hero2-in"><h1>Když s veřejností mocní nehrají fér, bráníme ji</h1><p class="todo">[Stávající úvodní text: kdo jsme, od roku 2009]</p><div class="btns"><span class="don">Darovat</span><span class="ghost">Aktuální kauzy</span></div></div><span class="hero2-cap">Vojtěch Razima, <span class="todo">[funkce]</span></span></section>
 
-<section class="sec alt" id="s2"><div class="nums"><div><b>2009</b><span>rok založení</span></div><div><b>72&nbsp;%</b><span>průměrná úspěšnost<br>uzavřených kauz</span></div><div><b>6&nbsp;000+</b><span>dárců</span></div></div><p class="nums-note">Stav k 31. 12. 2025</p></section>
+<section class="sec alt" id="s2" style="padding-top:38px;padding-bottom:38px"><div class="nums"><div><b>2009</b><span>rok založení</span></div><div><b>72&nbsp;%</b><span>průměrná úspěšnost<br>uzavřených kauz</span></div><div><b>6&nbsp;000+</b><span>dárců</span></div></div><p class="nums-note">Stav k 31. 12. 2025</p></section>
 
 <section class="sec" id="s3"><h2>Aktuální kauzy</h2><div class="cards">
 <div class="c"><img src="p0.png"><h3>Stát organizuje plošné šmírování</h3><p>Plošný sběr dat o našich hovorech, zprávách a pohybu je podle dvou soudů nezákonný. Přesto pokračuje, a tak chystáme žalobu.</p><span class="more">Přečíst →</span></div>
@@ -107,9 +118,9 @@ h2{font-size:24px;margin-bottom:24px}
 <div class="c"><img src="p2.png"><h3>Trubkové rámy na policejních vozidlech jsou nebezpečné nejen pro chodce</h3><p>Rámy zranily nejméně 12 lidí a ohrožují chodce, cyklisty i motorkáře. Ministerstvo vnitra je přesto dál kupuje.</p><span class="more">Přečíst →</span></div></div>
 <div class="center"><span class="btn">Zobrazit vše</span></div></section>
 
-<section class="sec alt" id="s4"><h2>Aktuality</h2><div class="news">
-<div class="n"><small>[datum]</small><b class="todo">[Název nejnovějšího článku]</b></div><div class="n"><small>[datum]</small><b class="todo">[Název článku]</b></div>
-<div class="n"><small>[datum]</small><b class="todo">[Název článku]</b></div><div class="n"><small>[datum]</small><b class="todo">[Název článku]</b></div></div>
+<section class="sec alt" id="s4"><h2>Aktuality</h2><div class="news2">
+<div class="nmain"><div class="ph nimg">Náhledový obrázek aktuality</div><small class="todo">[datum]</small><h3 class="todo">[Název nejnovějšího článku]</h3><p class="todo">[Perex: 1 až 3 věty, které shrnují, o čem článek je.]</p><span class="more">Přečíst →</span></div>
+<div class="nside"><div class="ns"><small class="todo">[datum]</small><b class="todo">[Název článku]</b></div><div class="ns"><small class="todo">[datum]</small><b class="todo">[Název článku]</b></div><div class="ns"><small class="todo">[datum]</small><b class="todo">[Název článku]</b></div></div></div>
 <div class="center"><span class="btn">Zobrazit vše</span></div></section>
 
 <section class="sec" id="s5"><h2>Co se nám povedlo</h2><div class="succ">
