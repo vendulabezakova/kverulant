@@ -95,6 +95,7 @@ $kv_socials = array_filter( $kv_socials, function ( $s ) {
             <ul class="kv-footer__legal">
                 <li>&copy; <?php echo esc_html( date( 'Y' ) ); ?> Kverulant.org o.p.s.</li>
                 <li><a href="<?php echo esc_url( home_url( '/podminky-pro-uzivatele-internetovych-stranek' ) ); ?>">Ochrana údajů</a></li>
+                <li><a href="<?php echo esc_url( home_url( '/vyrocni-zpravy-a-dalsi-informace/' ) ); ?>">Výroční zprávy a další informace</a></li>
                 <li><a href="http://wayback.webarchiv.cz/wayback/*/http://www.kverulant.org" target="_blank" rel="noopener">Archiv Národní knihovny</a></li>
                 <li><a href="https://www.ochranademokracie.cz/" target="_blank" rel="noopener">Síť k ochraně demokracie</a></li>
             </ul>
