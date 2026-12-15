@@ -157,11 +157,11 @@
 
 	#affair-body.casses p,
 	#affair-body.casses li {
-		font-size: 17px;
+		font-size: 16px;
 	}
 
 	#affair-body.casses > p:first-of-type:has(> strong:only-child) {
-		font-size: 19px;
+		font-size: 18px;
 	}
 
 	#affair-body.casses > h2,
