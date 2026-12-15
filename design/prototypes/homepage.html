@@ -87,6 +87,10 @@ html{overflow-x:clip}
 .ft .bot{border-top:1px solid #5b52a8;margin-top:32px;padding-top:16px;font-size:13px;color:#d6d3f2;display:flex;gap:24px;flex-wrap:wrap}
 .ic{display:inline-block;width:40px;height:40px;border-radius:50%;background:#fff;margin-right:8px}
 /* mobil */
+.logos{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:24px}.logos span{height:96px;background:#fff;border:1px solid #e5e7eb;border-radius:4px;display:flex;align-items:center;justify-content:center;padding:16px}.logos img{max-width:100%;max-height:100%;object-fit:contain}
+.ft a,.ft span.l{color:#fff;font-size:15px;line-height:2;display:block}.ft p{margin:0 0 12px;font-size:15px;line-height:1.6;color:#e5e3f7}
+.ft .cols{grid-template-columns:1.2fr 1.1fr .8fr 1.3fr;gap:40px}.ft .nl{display:flex;gap:8px;margin-top:4px}.ft .nl .in{flex:1;height:44px;background:#fff;border:0;border-radius:4px;color:#6b7280;padding:0 14px;display:flex;align-items:center;font-size:15px}.ft .nl .b{height:44px;padding:0 20px;background:#fff;color:#312782;font-weight:700;border-radius:4px;display:flex;align-items:center;font-size:16px}
+.ft .c2 span.l{line-height:1.75}.ft .icons{display:flex;gap:12px;margin-top:4px}.ft .ic{width:40px;height:40px;border-radius:50%;background:#fff;display:inline-flex;align-items:center;justify-content:center;margin:0}
 .bar{display:none}
 @media (max-width:900px){.hd-ph{height:65px}.hd{height:64px;padding:0 16px}.hd img{height:40px}.nav,.hd .don{display:none}
 .ham{display:block!important;margin-left:auto;font-size:26px;color:#312782}
@@ -101,10 +105,10 @@ h2{font-size:26px;margin-bottom:24px}
 .hero h1{font-size:30px}.hero p{font-size:17px;margin-bottom:24px}
 .btns{flex-direction:column}.btns .don,.btns .ghost{width:100%}
 .nums{grid-template-columns:1fr;gap:16px}.nums b{font-size:36px}
-.cards,.succ,.two,.news,.news2,.gift,.nl,.ft .cols{grid-template-columns:1fr}.news2{gap:24px}.nmain{grid-column:auto}.nmain h3{font-size:22px}
+.cards,.succ,.two,.news,.news2,.gift,.nl,.ft .cols{grid-template-columns:1fr!important}.news2{gap:24px}.nmain{grid-column:auto}.nmain h3{font-size:22px}
 .cards,.succ{gap:0}.c,.s{padding:24px 0;border-bottom:1px solid #e5e7eb}
 .gift{padding:24px;gap:24px}.chips{display:grid;grid-template-columns:1fr 1fr}
-.ft{padding:32px 16px}.ft .cols{gap:24px}
+.ft{padding:32px 16px}.ft .cols{gap:24px}.logos{grid-template-columns:repeat(3,1fr)}.ft .cols{grid-template-columns:1fr!important}
 .nl{gap:16px}.form{flex-direction:column}.go{justify-content:center}
 .bar{display:block;position:sticky;bottom:0;background:#fff;border-top:1px solid #e5e7eb;padding:8px 16px}
 .bar .don{width:100%}}
@@ -136,14 +140,16 @@ h2{font-size:26px;margin-bottom:24px}
 
 <section class="sec" id="s6" style="padding-top:0"><div class="gift"><div><h2>Podpořte Kverulant.org</h2><p>Od roku 2009 odhalujeme korupci, zastavujeme plýtvání veřejnými penězi a tlačíme na úřady, aby měřily všem stejně. Nebereme peníze od státu – naši nezávislost drží firmy a lidé, kterým záleží na prostředí, ve kterém podnikají i žijí.</p></div><div><div class="seg"><span class="on">Měsíčně</span><span>Jednorázově</span></div><div class="chips"><span>200 Kč</span><span>500 Kč</span><span>1 000 Kč</span><span>Jiná částka</span></div><span class="don">Darovat</span><p style="font-size:13px;margin:10px 0 0;line-height:1.5;color:#6b7280">Po kliknutí vás přesměrujeme na Darujme.cz, kde platbu zpracují.</p></div></div></section>
 
-<section class="sec alt" id="s7"><div class="nl"><h2>Chcete dostávat informace o nejdůležitějších kauzách?</h2><div class="form"><span class="in">E-mail</span><span class="go">Přihlásit</span></div></div></section>
+<section class="sec alt" id="s8"><h2>Kverulanta podporují</h2><div class="logos"><span><img src="loga/jablotron.png" alt="Jablotron"></span><span><img src="loga/czc.png" alt="CZC.cz"></span><span><img src="loga/alza.png" alt="Alza.cz"></span><span><img src="loga/google-grants.png" alt="Google Grants"></span><span><img src="loga/nadace-partnerstvi.png" alt="Nadace Partnerství"></span><span><img src="loga/fair-trade-centrum.png" alt="Fair Trade Centrum"></span></div><div class="center"><span class="btn">Všichni dárci</span></div></section>
 
-<section class="sec" id="s8"><h2>Zapojte se</h2><div class="two">
-<div class="z"><h3>Podcast Kverulant se ptá</h3><p class="todo">[Krátký popis]</p><span class="more">Poslechnout →</span></div>
-<div class="z"><h3>E-shop</h3><p class="todo">[Krátký popis, spolupráce s Givt]</p><span class="more">Do e-shopu →</span></div></div></section>
-
-<footer class="ft"><div class="cols"><div><h4>Kverulant.org o.p.s.</h4>Pražská 1148, Praha 10, 102 00<br>info@kverulant.org<br>IČO 28925165 · Výpis z rejstříku</div><div><h4>Web</h4>Kauzy · Aktuality · O nás · Zapojte se · Aprílové vtipy · About Kverulant</div><div><h4>Sledujte nás</h4><span class="ic"></span><span class="ic"></span><span class="ic"></span><span class="ic"></span><span class="ic"></span><span class="ic"></span></div></div>
-<div class="bot"><span>© Kverulant.org o.p.s.</span><span>Ochrana údajů</span><span>Archiv Národní knihovny</span><span>Síť k ochraně demokracie</span></div></footer>
+<footer class="ft"><div class="cols" style="grid-template-columns:1.2fr 1.1fr .8fr 1.3fr">
+   <div><div style="background:#fff;border-radius:4px;padding:12px 16px;display:inline-block"><img src="logo-orez.png" style="width:260px;display:block" alt="Kverulant.org"></div></div>
+   <div class="c2"><h4>Kontakt</h4><span class="l" style="font-size:15px;line-height:1.8">Kverulant.org o.p.s.<br>Pražská 1148, Praha 10, 102 00<br>info@kverulant.org<br>IČO 28925165 · <u>Výpis z rejstříku</u></span></div>
+   <div><h4>Web</h4><a>Kauzy</a><a>Aktuality</a><a>O nás</a><a>Zapojte se</a><a>Aprílové vtipy</a><a lang="en" style="margin-top:8px"><svg viewBox="0 0 60 30" width="24" height="12" style="vertical-align:-1px;margin-right:8px;border-radius:2px" aria-hidden="true"><clipPath id="t"><path d="M30 15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0 0v30h60v-30z" fill="#012169"/><path d="M0 0l60 30m0-30l-60 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30l-60 30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30m-30-15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30m-30-15h60" stroke="#C8102E" stroke-width="6"/></svg>About Kverulant</a></div>
+   <div><h4>Newsletter</h4><p>Chcete dostávat informace o nejdůležitějších kauzách?</p><div class="nl"><div class="in">váš@email.cz</div><div class="b">Odebírat</div></div>
+    <h4 style="margin-top:28px">Sítě</h4><div class="icons"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><text x="12" y="19" text-anchor="middle" font-family="Open Sans" font-weight="700" font-size="20" fill="#312782" stroke="none">f</text></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5L5 19"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3.5"/><path d="M10 9.5v5l4.5-2.5z" fill="#312782"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="#312782"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><text x="12" y="18" text-anchor="middle" font-family="Open Sans" font-weight="700" font-size="14" fill="#312782" stroke="none">in</text></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4M9 21h6"/></svg></span></div></div>
+  </div>
+  <div class="bot"><span>© Kverulant.org o.p.s.</span><span>Ochrana údajů</span><span>Archiv Národní knihovny</span><span>Síť k ochraně demokracie</span></div></footer>
 <div class="bar"><span class="don">Darovat</span></div>
 <script>(function(){var h=document.querySelector(".hd");function f(){var y=window.scrollY,s=h.classList.contains("is-small");if(!s&&y>60)h.classList.add("is-small");else if(s&&y<8)h.classList.remove("is-small")}f();window.addEventListener("scroll",f,{passive:true})})();</script>
 </body></html>
