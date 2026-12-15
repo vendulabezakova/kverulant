@@ -439,12 +439,12 @@
 	}
 
 	.kv-nav__link {
-		font-size: 20px;
+		font-size: 18px;
 		letter-spacing: .01em;
 		transition: font-size .25s ease;
 	}
 
 	.kv-header.is-scrolled .kv-nav__link {
-		font-size: 17px;
+		font-size: 16px;
 	}
 }
