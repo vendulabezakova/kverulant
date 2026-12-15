@@ -1,6 +1,6 @@
 /*
  * Hlavička (slid „Hlavička: návrh“).
- * Počítač: výška 80 px. Mobil: větší logo (výška lišty 80 px), při scrollu se lišta zmenší na 56 px.
+ * Počítač: lišta 100 px, po scrollu se zmenší na 68 px a zůstává nahoře (jako v prototypu homepage). Mobil: větší logo (výška lišty 80 px), při scrollu se lišta zmenší na 56 px.
  * Místo pro hlavičku má pevnou výšku, takže se obsah pod ní nikdy neposune (CLS).
  */
 .kv-header {
@@ -398,5 +398,53 @@
 
 	body {
 		padding-bottom: 64px;
+	}
+}
+
+/* Počítač: větší lišta z prototypu homepage. Lišta je fixní a místo pro hlavičku má pevnou výšku
+   (100 px), takže zmenšení lišty nehýbe obsahem a u vrcholu stránky nic neposkakuje. */
+@media (min-width: 992px) {
+	.kv-header {
+		--kv-bar-h: 100px;
+		height: 100px;
+	}
+
+	.kv-header.is-scrolled {
+		--kv-bar-h: 68px;
+	}
+
+	.kv-header__bar {
+		position: fixed;
+		top: 0;
+		right: 0;
+		left: 0;
+		transition: height .25s ease, box-shadow .25s ease;
+	}
+
+	.admin-bar .kv-header__bar {
+		top: 32px;
+	}
+
+	.kv-header.is-scrolled .kv-header__bar {
+		box-shadow: 0 2px 10px rgba(0, 0, 0, .08);
+	}
+
+	.kv-header .kv-header__logo img {
+		height: 58px !important;
+		transition: height .25s ease;
+	}
+
+	.kv-header.is-scrolled .kv-header__logo img {
+		height: 40px !important;
+	}
+
+	.kv-nav__link {
+		font-size: 20px;
+		letter-spacing: .01em;
+		transition: font-size .25s ease;
+	}
+
+	.kv-header.is-scrolled .kv-nav__link {
+		font-size: 17px;
 	}
 }
