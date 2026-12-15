@@ -130,7 +130,7 @@ h2{font-size:26px;margin-bottom:24px}
 .bar .don{width:100%}}
 .ham{display:none}
 /* Chování po najetí myší (jen zařízení s myší; odkazy zatím nevedou nikam) */
-.seg span,.don,.ghost,.btn,.more,.c,.s,.nmain,.ns,.z,.chips span,.ft a,.ft .ic,.nv>a,.dd a,.ab{cursor:pointer}
+.ft .nl .b,.seg span,.don,.ghost,.btn,.more,.c,.s,.nmain,.ns,.z,.chips span,.ft a,.ft .ic,.nv>a,.dd a,.ab{cursor:pointer}
 .seg span,.don,.ghost,.btn,.chips span,.z,.ft .ic{transition:background-color .15s ease,color .15s ease,border-color .15s ease}
 .don:focus-visible,.ghost:focus-visible,.btn:focus-visible{outline:3px solid #312782;outline-offset:2px}
 @media (hover:hover){
@@ -145,7 +145,7 @@ h2{font-size:26px;margin-bottom:24px}
 .seg span:not(.on):hover{background:#efeef5}
 .nv>a:hover{color:#312782}
 .ft a:hover{text-decoration:underline;text-underline-offset:3px}
-.ft .ic:hover{background:#e5e3f7}
+.ft .ic:hover,.ft .nl .b:hover{background:#e5e3f7}
 }
 </style></head><body id="b">
 <div class="hd-ph"><div class="hd"><img src="logo-orez.png" alt="Kverulant.org"><div class="nav"><span class="nv"><button type="button" class="nvb" aria-expanded="false">Kauzy<span class="car">▾</span></button><div class="dd" hidden><a class="top" href="#">Všechny kauzy</a><a href="#">Aktuální</a><a href="#">Dokončené</a></div></span><span class="nv"><a href="#">Aktuality</a></span><span class="nv"><button type="button" class="nvb" aria-expanded="false">O nás<span class="car">▾</span></button><div class="dd" hidden><a class="top" href="#">O nás</a><a href="#">O Kverulantovi</a><a href="#">Kverulantovi dárci</a><a href="#">Občasník</a><a href="#">Kontakt</a></div></span></div><span class="don">Darovat</span><button type="button" class="ham" id="ham" aria-expanded="false" aria-label="Menu">☰</button></div>
@@ -181,8 +181,7 @@ h2{font-size:26px;margin-bottom:24px}
    <div><div style="background:#fff;border-radius:4px;padding:12px 16px;display:inline-block;max-width:100%"><img src="logo.png" style="width:260px;max-width:100%;height:auto;display:block" alt="Kverulant.org"></div></div>
    <div class="c2"><h4>Kontakt</h4><span class="l" style="font-size:15px;line-height:1.8">Kverulant.org o.p.s.<br>Pražská 1148, Praha 10, 102 00<br>info@kverulant.org<br>IČO 28925165 · <a class="il">Výpis z rejstříku</a></span></div>
    <div><h4>Web</h4><a>Kauzy</a><a>Aktuality</a><a>O nás</a><a>E-shop</a><a>Kverulantův podcast</a><a>Aprílové vtipy</a><a lang="en" style="margin-top:8px"><svg viewBox="0 0 60 30" width="24" height="12" style="vertical-align:-1px;margin-right:8px;border-radius:2px" aria-hidden="true"><clipPath id="t"><path d="M30 15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0 0v30h60v-30z" fill="#012169"/><path d="M0 0l60 30m0-30l-60 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30l-60 30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30m-30-15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30m-30-15h60" stroke="#C8102E" stroke-width="6"/></svg>About Kverulant</a></div>
-   <div><h4>Newsletter</h4><p>Chcete dostávat informace o nejdůležitějších kauzách?</p><div class="nl"><div class="in">váš@email.cz</div><div class="b">Odebírat</div></div>
-    <label class="consent"><input type="checkbox"><span>Souhlasím se zpracováním osobních údajů pro zasílání newsletteru. <a class="il">Ochrana údajů</a></span></label>
+   <div><h4>Newsletter</h4><p>Chcete dostávat informace o nejdůležitějších kauzách?</p><div class="nl"><div class="b">Přihlásit se k odběru</div></div>
     <h4 style="margin-top:28px">Sítě</h4><div class="icons"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><text x="12" y="19" text-anchor="middle" font-family="Open Sans" font-weight="700" font-size="20" fill="#312782" stroke="none">f</text></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5L5 19"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3.5"/><path d="M10 9.5v5l4.5-2.5z" fill="#312782"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="#312782"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><text x="12" y="18" text-anchor="middle" font-family="Open Sans" font-weight="700" font-size="14" fill="#312782" stroke="none">in</text></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4M9 21h6"/></svg></span></div></div>
   </div>
   <div class="bot"><span>© Kverulant.org o.p.s.</span><a>Ochrana údajů</a><a>Výroční zprávy a další informace</a><a>Archiv Národní knihovny</a><a>Síť k ochraně demokracie</a><a>Nastavení cookies</a></div></footer>
