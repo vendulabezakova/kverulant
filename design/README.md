@@ -16,3 +16,5 @@ HTML prototypy, ze kterých mockupy vznikly. Otevřou se dvojklikem.
 Fotografie `p0–p2.png`, `razima-hero.webp` (desktop, postava z původní fotky, zvětšená a doostřená, na pozadí upraveném a rozšířeném pomocí AI) a `razima-hero-siroka.webp` (mobil, zvětšený a doostřený výřez) jsou fotky od Kverulantu, jen pro náhled prototypů. Do šablony nepatří a nahradí je kvalitnější fotky od Kverulantu.
 
 Loga ve složce `design/prototypes/loga/` jsou ochranné známky jejich vlastníků (podporovatelé Kverulantu), použitá jen jako ukázka v prototypu. Finální výběr log a souhlas s jejich použitím na homepage určí Kverulant.
+
+- `prototypes/logo/` jsou vektorová loga Kverulant.org (SVG vyříznutá z PDF, které poslal Kverulant): bez claimu, s claimem „Když s veřejností…“, „Hard core watchdog“ a „Založeno v roce 2009“. Prototyp homepage používá variantu s claimem „Když s veřejností…“.
