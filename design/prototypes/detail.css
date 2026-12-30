@@ -33,7 +33,7 @@
 
 /* Ve zkratce: text z pole Výňatek */
 .sum{background:#f7f6fa;border-radius:4px;padding:24px 32px;margin-bottom:32px}
-.sum h2{margin:0 0 12px;font-size:20px}
+.txt .sum h2{margin:0 0 12px;font-size:20px}
 .sum ul{margin:0}
 .sum li:last-child{margin:0}
 
