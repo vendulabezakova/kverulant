@@ -9,7 +9,7 @@ Obrázky návrhů: hlavička a rozbalené menu, patička (návrh 1 a návrh 2 s 
 HTML prototypy, ze kterých mockupy vznikly. Otevřou se dvojklikem.
 - `header-footer.html`: hlavička, menu, patička (obě varianty).
 - `homepage.html`: celá homepage. Texty v hranatých závorkách jsou placeholdery, obsah dodá Kverulant.
-- `o-nas.html`: přehledová stránka O nás. Čísla jsou z výroční zprávy 2025 a z homepage, texty jsou návrh, chybějící údaje jsou v hranatých závorkách. Hlavička a patička jsou stejné jako v `homepage.html`.
+- `o-nas.html`: přehledová stránka O nás. Čísla jsou z výroční zprávy 2025 a z homepage. Sekce s týmem čeká na ověření u Kverulantu. Texty jsou návrh, chybějící údaje jsou v hranatých závorkách. Hlavička a patička jsou stejné jako v `homepage.html`.
 - `karty.html`: karty kauz.
 - `detail-kauzy.html`: detail kauzy s dlouhým perexem, jak ho dnes redaktoři píšou. Titulek a perex jsou ze skutečné kauzy, zbytek je zástupný text.
 - `detail-kauzy-kratky-perex.html`: totéž s krátkým perexem (doporučená délka). Používají `assets/css/article.css`.

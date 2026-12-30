@@ -1,4 +1,4 @@
-<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex"><title>O nás | Kverulant.org</title><meta name="description" content="Kdo je Kverulant.org: nezávislý hlídač veřejných peněz od roku 2009. Jak pracujeme, co se povedlo, kdo za tím stojí a z čeho žijeme."><link rel="stylesheet" href="../fonts/fonts.css"><style>
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex"><title>O nás | Kverulant.org</title><meta name="description" content="Kdo je Kverulant.org: nezávislý hlídač veřejných peněz od roku 2009. Jak pracujeme, co se nám povedlo a kdo za tím stojí."><link rel="stylesheet" href="../fonts/fonts.css"><style>
 *{box-sizing:border-box}
 body{margin:0;font-family:'Open Sans',sans-serif;color:#1f2937;background:#fff}
 .hd-ph{height:101px}
@@ -152,24 +152,16 @@ h2{font-size:26px;margin-bottom:24px}
 }
 
 /* --- O nás --- */
-.sec,.about{scroll-margin-top:67px}
 .lead{margin:0;max-width:720px;font-size:18px;line-height:1.7;color:#4b5563}
 h2.t{margin-bottom:12px}
-.lead+.steps,.lead+.succ,.lead+.money{margin-top:32px}
-.about{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center;padding:56px max(48px,calc(50vw - 584px))}
-.about h1{margin:0 0 16px;font-size:44px;line-height:1.15;color:#312782}
-.about p{margin:0 0 16px;font-size:18px;line-height:1.7;color:#374151}
-.about .btns{margin-top:28px}
-.about figure,.boss figure{margin:0}
-.about img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:75% 30%;border-radius:4px}
-figcaption{margin-top:8px;font-size:14px;color:#6b7280}
+.lead+.steps{margin-top:32px}
+.intro{background:#f7f6fa;padding:64px max(48px,calc(50vw - 584px)) 40px}
+.intro-t{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;padding-bottom:48px;margin-bottom:40px;border-bottom:1px solid #d9d6e6}
+.intro h1{margin:0;font-size:44px;line-height:1.15;color:#312782}
+.intro-t p{margin:0 0 16px;font-size:18px;line-height:1.7;color:#374151}.intro-t p:last-child{margin:0}
 .nums.n4{grid-template-columns:repeat(4,1fr)}
-.toc{display:flex;flex-wrap:wrap;gap:4px 28px;padding:14px max(48px,calc(50vw - 584px));border-bottom:1px solid #e5e7eb;font-size:16px}
-.toc a{color:#312782;font-weight:600;text-decoration:none;padding:8px 0}
-.toc a:hover{text-decoration:underline;text-underline-offset:3px}
-.toc a:focus-visible,.docs a:focus-visible,.ct a:focus-visible{outline:3px solid #312782;outline-offset:2px}
 .vals{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:32px}
-.vals h3,.steps h3,.money h3,.team h3{margin:0 0 8px;font-size:20px;line-height:1.3;color:#312782}
+.vals h3,.steps h3,.team h3{margin:0 0 8px;font-size:20px;line-height:1.3;color:#312782}
 .vals p,.steps p{margin:0;font-size:16px;line-height:1.6;color:#4b5563}
 .steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,1fr);gap:32px;counter-reset:k}
 .steps li{counter-increment:k;border-top:2px solid #312782;padding-top:16px}
@@ -177,44 +169,24 @@ figcaption{margin-top:8px;font-size:14px;color:#6b7280}
 .res{font-size:28px;font-weight:700;line-height:1.2;color:#312782}
 .s small{font-size:14px;color:#6b7280}
 .s.r{border-top:1px solid #d9d6e6;padding-top:20px}
-.now{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
-.vid{aspect-ratio:16/9;font-size:15px}
-.now p{margin:0 0 24px;font-size:16px;line-height:1.7;color:#4b5563}
-.boss{display:grid;grid-template-columns:1fr 1.6fr;gap:48px;align-items:start}
-.boss p{margin:0 0 16px;font-size:16px;line-height:1.7;color:#4b5563}
+.now{display:flex;align-items:center;justify-content:space-between;gap:40px}.now .btn{flex:none}
 .team{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px}
 .team .ph{aspect-ratio:1;margin-bottom:12px}
 .team h3{font-size:17px;margin:0}.team p{margin:2px 0 0;font-size:15px}
-.money{display:grid;grid-template-columns:1fr 1fr;gap:64px}
-.money h3{margin-bottom:20px}
-.bars{margin:0;display:grid;gap:18px}
-.bars div{display:grid;grid-template-columns:1fr auto;gap:6px 16px;font-size:16px}
-.bars dt{color:#1f2937}.bars dd{margin:0;font-weight:700;color:#1f2937;font-variant-numeric:tabular-nums}
-.bars i{grid-column:1/-1;display:block;height:12px;width:var(--w);min-width:4px;background:#312782;border-radius:0 4px 4px 0}
 .docs{margin:32px 0 0;font-size:16px;line-height:1.7;color:#4b5563}
-.docs a,.ct a{color:#312782;font-weight:700}
-.ct{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-.ct h3{margin:0 0 8px;font-size:17px;color:#312782}.ct p{margin:0;font-size:16px;line-height:1.7;color:#374151}
 @media (max-width:900px){
-.sec,.about{scroll-margin-top:0}
-.about{grid-template-columns:1fr;gap:28px;padding:28px 16px 36px}.about h1{font-size:30px}.about p,.lead{font-size:17px}
+.intro{padding:32px 16px}.intro-t{grid-template-columns:1fr;gap:16px;padding-bottom:28px;margin-bottom:28px}.intro h1{font-size:30px}.intro-t p,.lead{font-size:17px}
 .nums.n4{grid-template-columns:1fr 1fr;gap:24px 12px}.nums.n4 span{font-size:15px}
-.toc{flex-wrap:nowrap;overflow-x:auto;gap:24px;padding:6px 16px;white-space:nowrap}.toc a{padding:12px 0}
-.vals,.steps,.now,.boss,.money,.ct{grid-template-columns:1fr;gap:28px}.money{gap:40px}
+.vals,.steps{grid-template-columns:1fr;gap:28px}.now{flex-direction:column;align-items:flex-start;gap:24px}
 .team{grid-template-columns:1fr 1fr;gap:24px 16px}
 .s.r{border-top:0;padding-top:24px}
 }
 </style></head><body id="b">
-<div class="hd-ph"><div class="hd"><a href="homepage.html" style="display:flex"><img src="logo/logo-claim-kdyz-s-verejnosti.svg" alt="Kverulant.org, úvodní stránka"></a><div class="nav"><span class="nv"><button type="button" class="nvb" aria-expanded="false">Kauzy<span class="car">▾</span></button><div class="dd" hidden><a class="top" href="#">Všechny kauzy</a><a href="#">Aktuální</a><a href="#">Dokončené</a></div></span><span class="nv"><a href="#">Aktuality</a></span><span class="nv"><button type="button" class="nvb" aria-expanded="false">O nás<span class="car">▾</span></button><div class="dd" hidden><a class="top" href="o-nas.html">O nás</a><a href="#poslani">O Kverulantovi</a><a href="#">Kverulantovi dárci</a><a href="#">Občasník</a><a href="#kontakt">Kontakt</a></div></span></div><span class="don">Darovat</span><button type="button" class="ham" id="ham" aria-expanded="false" aria-label="Menu">☰</button></div>
-<div class="mp" id="mp" hidden><div class="acc"><button type="button" class="ab" aria-expanded="false">Kauzy <span class="car">▾</span></button><div class="sub" hidden><a href="#"><b>Všechny kauzy</b></a><a href="#">Aktuální</a><a href="#">Dokončené</a></div><a class="ab" href="#">Aktuality</a><button type="button" class="ab" aria-expanded="false">O nás <span class="car">▾</span></button><div class="sub" hidden><a href="o-nas.html"><b>O nás</b></a><a href="#poslani">O Kverulantovi</a><a href="#">Kverulantovi dárci</a><a href="#">Občasník</a><a href="#kontakt">Kontakt</a></div><span class="don" style="margin:16px 0">Darovat</span></div></div></div>
+<div class="hd-ph"><div class="hd"><a href="homepage.html" style="display:flex"><img src="logo/logo-claim-kdyz-s-verejnosti.svg" alt="Kverulant.org, úvodní stránka"></a><div class="nav"><span class="nv"><button type="button" class="nvb" aria-expanded="false">Kauzy<span class="car">▾</span></button><div class="dd" hidden><a class="top" href="#">Všechny kauzy</a><a href="#">Aktuální</a><a href="#">Dokončené</a></div></span><span class="nv"><a href="#">Aktuality</a></span><span class="nv"><button type="button" class="nvb" aria-expanded="false">O nás<span class="car">▾</span></button><div class="dd" hidden><a class="top" href="o-nas.html">O nás</a><a href="#">O Kverulantovi</a><a href="#">Kverulantovi dárci</a><a href="#">Občasník</a><a href="#">Kontakt</a></div></span></div><span class="don">Darovat</span><button type="button" class="ham" id="ham" aria-expanded="false" aria-label="Menu">☰</button></div>
+<div class="mp" id="mp" hidden><div class="acc"><button type="button" class="ab" aria-expanded="false">Kauzy <span class="car">▾</span></button><div class="sub" hidden><a href="#"><b>Všechny kauzy</b></a><a href="#">Aktuální</a><a href="#">Dokončené</a></div><a class="ab" href="#">Aktuality</a><button type="button" class="ab" aria-expanded="false">O nás <span class="car">▾</span></button><div class="sub" hidden><a href="o-nas.html"><b>O nás</b></a><a href="#">O Kverulantovi</a><a href="#">Kverulantovi dárci</a><a href="#">Občasník</a><a href="#">Kontakt</a></div><span class="don" style="margin:16px 0">Darovat</span></div></div></div>
 
 <main>
-<section class="about" id="s1"><div><h1>Hlídáme, jak stát zachází s&nbsp;vašimi penězi</h1><p>Kverulant.org je nezávislá obecně prospěšná společnost. Od roku 2009 odhalujeme korupci, zastavujeme plýtvání veřejnými penězi a tlačíme na úřady, aby měřily všem stejně.</p><p>Nebereme peníze od státu. Platí nás lidé a firmy, kterým na tom záleží.</p><div class="btns"><span class="don">Darovat</span><a class="ghost" href="#uspechy" style="text-decoration:none">Co se nám povedlo</a></div></div>
-<figure><img src="razima-hero-siroka.webp" width="2134" height="1480" alt="Vojtěch Razima"><figcaption>Vojtěch Razima, zakladatel a ředitel</figcaption></figure></section>
-
-<section class="sec alt" aria-label="Kverulant v číslech" style="padding-top:38px;padding-bottom:38px"><div class="nums n4"><div><b>118</b><span>kauz od roku 2009</span></div><div><b>88</b><span>z nich dokončených</span></div><div><b>72&nbsp;%</b><span>průměrná úspěšnost<br>dokončených kauz</span></div><div><b>4&nbsp;500+</b><span>dárců</span></div></div><p class="nums-note">Stav k 31. 12. 2025</p></section>
-
-<nav class="toc" aria-label="Na této stránce"><a href="#poslani">Poslání</a><a href="#jak-pracujeme">Jak pracujeme</a><a href="#uspechy">Co se povedlo</a><a href="#lide">Lidé</a><a href="#hospodareni">Hospodaření</a><a href="#kontakt">Kontakt</a></nav>
+<section class="intro" id="s1"><div class="intro-t"><h1>Hlídáme, jak stát zachází s&nbsp;vašimi penězi</h1><div><p>Kverulant.org je nezávislá obecně prospěšná společnost. Od roku 2009 odhalujeme korupci, zastavujeme plýtvání veřejnými penězi a tlačíme na úřady, aby měřily všem stejně.</p><p>Nebereme peníze od státu. Platí nás lidé a firmy, kterým na tom záleží.</p></div></div><div class="nums n4"><div><b>118</b><span>kauz od roku 2009</span></div><div><b>88</b><span>z nich dokončených</span></div><div><b>72&nbsp;%</b><span>průměrná úspěšnost<br>dokončených kauz</span></div><div><b>4&nbsp;500+</b><span>dárců</span></div></div><p class="nums-note">Stav k 31. 12. 2025</p></section>
 
 <section class="sec" id="poslani"><h2 class="t">Proč Kverulant existuje</h2><p class="lead">Politici a úřady rozhodují o penězích nás všech. Chceme, aby rozhodovali otevřeně a nesli za to odpovědnost.</p><div class="vals"><div><h3>Hájíme veřejnost</h3><p>Ozveme se tam, kde má jednotlivec proti úřadu nebo velké firmě malou šanci.</p></div><div><h3>Opíráme se o doklady</h3><p>Vycházíme ze smluv, auditů a rozpočtů. Dokumenty zveřejňujeme, ať si je může přečíst každý.</p></div><div><h3>Jsme nezávislí</h3><p>Nebereme peníze od státu, proto ho můžeme kritizovat bez ohledu na to, kdo zrovna vládne.</p></div></div></section>
 
@@ -226,15 +198,12 @@ figcaption{margin-top:8px;font-size:14px;color:#6b7280}
 <div class="s r"><div class="sb"><small>Pražské stavební předpisy</small><span class="res">Méně billboardů v Praze</span><p>Prosadili jsme pravidla, která v Praze zásadně omezila velkoplošnou reklamu.</p><span class="more">Přečíst <span class="ar">→</span></span></div></div></div>
 <div class="center"><span class="btn">Všechny dokončené kauzy</span></div></section>
 
-<section class="sec alt" id="ted"><div class="now"><div class="ph vid">[video: shrnutí práce za poslední měsíce]</div><div><h2 class="t">Na čem děláme teď</h2><p>Při zkoušce sirén pravidelně shrnujeme, co jsme za poslední měsíce udělali. Pusťte si video, nebo si přečtěte poslední přehled.</p><span class="btn">Poslední přehled práce</span></div></div></section>
+<section class="sec alt now" id="ted"><div><h2 class="t">Na čem děláme teď</h2><p class="lead">Při zkoušce sirén pravidelně shrnujeme, co jsme za poslední měsíce udělali.</p></div><span class="btn">Poslední přehled práce</span></section>
 
-<section class="sec" id="lide"><h2 class="t">Kdo za Kverulantem stojí</h2><p class="lead">Kverulanta založil Vojtěch Razima a dodnes ho vede. V roce 2025 pro něj pracovalo šest lidí.</p><div class="team"><div><div class="ph">[foto]</div><h3>Vojtěch Razima</h3><p>zakladatel a ředitel</p></div><div><div class="ph">[foto]</div><h3>[jméno]</h3><p class="todo">[role]</p></div><div><div class="ph">[foto]</div><h3>[jméno]</h3><p class="todo">[role]</p></div><div><div class="ph">[foto]</div><h3>[jméno]</h3><p class="todo">[role]</p></div></div><p class="docs todo">[doplnit: členové správní a dozorčí rady]</p></section>
+<section class="sec" id="lide"><h2 class="t">Kdo za Kverulantem stojí</h2><p class="lead">Kverulanta založil Vojtěch Razima a dodnes ho vede. V roce 2025 pro něj pracovalo šest lidí.</p><div class="team"><div><div class="ph">[foto]</div><h3>Vojtěch Razima</h3><p>zakladatel a ředitel</p></div><div><div class="ph">[foto]</div><h3>[jméno]</h3><p class="todo">[role]</p></div><div><div class="ph">[foto]</div><h3>[jméno]</h3><p class="todo">[role]</p></div><div><div class="ph">[foto]</div><h3>[jméno]</h3><p class="todo">[role]</p></div></div><p class="docs todo">[ověřit s Kverulantem, jestli tu tým a členy rad chtějí mít]</p></section>
 
-<section class="sec alt" id="hospodareni"><h2 class="t">Z čeho žijeme</h2><p class="lead">V roce 2025 jsme získali 3,46 milionu korun a utratili 3,1 milionu. Skoro 70 % příjmů tvořily dary od lidí.</p><div class="money"><div><h3>Odkud peníze přišly</h3><dl class="bars"><div><dt>Lidé</dt><dd>2,40 mil. Kč</dd><i style="--w:100%" aria-hidden="true"></i></div><div><dt>Firmy</dt><dd>0,85 mil. Kč</dd><i style="--w:35.4%" aria-hidden="true"></i></div><div><dt>Nadace</dt><dd>0,11 mil. Kč</dd><i style="--w:4.4%" aria-hidden="true"></i></div><div><dt>Ostatní, např. náhrady ze soudních sporů</dt><dd>0,10 mil. Kč</dd><i style="--w:4.4%" aria-hidden="true"></i></div></dl></div><div><h3>Za co jsme je utratili</h3><dl class="bars"><div><dt>Mzdy</dt><dd>45&nbsp;%</dd><i style="--w:100%" aria-hidden="true"></i></div><div><dt>Právní náklady</dt><dd>25&nbsp;%</dd><i style="--w:55.6%" aria-hidden="true"></i></div><div><dt>Ostatní</dt><dd>30&nbsp;%</dd><i style="--w:66.7%" aria-hidden="true"></i></div></dl></div></div><p class="docs">Podrobnosti najdete ve <a href="#">výroční zprávě za rok 2025</a>. Starší roky jsou mezi <a href="#">výročními zprávami</a>, seznam dárců na stránce <a href="#">Kverulantovi dárci</a>.</p></section>
+<section class="sec" id="s6" style="padding-top:0"><div class="gift"><div><h2>Podpořte Kverulant.org</h2><p>Od roku 2009 odhalujeme korupci, zastavujeme plýtvání veřejnými penězi a tlačíme na úřady, aby měřily všem stejně. Nebereme peníze od státu – naši nezávislost drží firmy a lidé, kterým záleží na prostředí, ve kterém podnikají i žijí.</p></div><div><div class="seg"><span class="on">Měsíčně</span><span>Jednorázově</span></div><div class="chips"><span>200 Kč</span><span>500 Kč</span><span>1 000 Kč</span><span>Jiná částka</span></div><span class="don">Darovat</span><p style="font-size:13px;margin:10px 0 0;line-height:1.5;color:#6b7280">Po kliknutí vás přesměrujeme na Darujme.cz, kde platbu zpracují.</p></div></div></section>
 
-<section class="sec" id="s6"><div class="gift"><div><h2>Podpořte Kverulant.org</h2><p>Od roku 2009 odhalujeme korupci, zastavujeme plýtvání veřejnými penězi a tlačíme na úřady, aby měřily všem stejně. Nebereme peníze od státu – naši nezávislost drží firmy a lidé, kterým záleží na prostředí, ve kterém podnikají i žijí.</p></div><div><div class="seg"><span class="on">Měsíčně</span><span>Jednorázově</span></div><div class="chips"><span>200 Kč</span><span>500 Kč</span><span>1 000 Kč</span><span>Jiná částka</span></div><span class="don">Darovat</span><p style="font-size:13px;margin:10px 0 0;line-height:1.5;color:#6b7280">Po kliknutí vás přesměrujeme na Darujme.cz, kde platbu zpracují.</p></div></div></section>
-
-<section class="sec" id="kontakt" style="padding-top:0"><h2>Kontakt</h2><div class="ct"><div><h3>Napište nám</h3><p><a href="mailto:info@kverulant.org">info@kverulant.org</a><br><span class="todo">[telefon, pokud ho chcete uvádět]</span></p></div><div><h3>Adresa</h3><p>Kverulant.org o.p.s.<br>Pražská 1148, Praha 10, 102 00</p></div><div><h3>Údaje o společnosti</h3><p>IČO 28925165<br><a href="#">Výpis z rejstříku</a></p></div></div></section>
 </main>
 <footer class="ft"><div class="cols" style="grid-template-columns:1.2fr 1.1fr .8fr 1.3fr">
    <div><div style="background:#fff;border-radius:4px;padding:12px 16px;display:inline-block;max-width:100%"><img src="logo/logo-claim-kdyz-s-verejnosti.svg" style="width:260px;max-width:100%;height:auto;display:block" alt="Kverulant.org"></div></div>
@@ -273,5 +242,4 @@ window.addEventListener("scroll",onScroll,{passive:true});mq.addEventListener("c
 var bar=document.querySelector(".bar"),hero=document.getElementById("s1");
 if(bar&&hero&&"IntersectionObserver" in window){bar.classList.add("off");
 new IntersectionObserver(function(en){bar.classList.toggle("off",en[0].isIntersecting)},{threshold:0}).observe(hero)}})();</script>
-<script>document.querySelectorAll('#mp a[href^="#"]:not([href="#"])').forEach(function(a){a.addEventListener("click",function(){document.getElementById("ham").click()})});</script>
 </body></html>
