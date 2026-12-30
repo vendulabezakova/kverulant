@@ -157,6 +157,7 @@ h2.t{margin-bottom:12px}
 .lead+.steps{margin-top:32px}
 .intro{background:#f7f6fa;padding:64px max(48px,calc(50vw - 584px)) 40px}
 .intro-t{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;padding-bottom:48px;margin-bottom:40px;border-bottom:1px solid #d9d6e6}
+.intro-t{grid-template-rows:auto 1fr;row-gap:28px}.intro-t>div{grid-column:2;grid-row:1/3}.intro-t .don{justify-self:start}
 .intro h1{margin:0;font-size:44px;line-height:1.15;color:#312782}
 .intro-t p{margin:0 0 16px;font-size:18px;line-height:1.7;color:#374151}.intro-t p:last-child{margin:0}
 .nums.n4{grid-template-columns:repeat(4,1fr)}
@@ -174,7 +175,7 @@ h2.t{margin-bottom:12px}
 .boss img{display:block;width:100%;height:auto;border-radius:4px}
 .boss p{margin:0 0 12px;font-size:18px;line-height:1.7;color:#4b5563}.boss .role{font-weight:600;color:#1f2937}.boss .todo{margin:0;color:#6b7280}
 @media (max-width:900px){
-.intro{padding:32px 16px}.intro-t{grid-template-columns:1fr;gap:16px;padding-bottom:28px;margin-bottom:28px}.intro h1{font-size:30px}.intro-t p,.lead{font-size:17px}
+.intro{padding:32px 16px}.intro-t>div{grid-column:auto;grid-row:auto}.intro-t .don{order:1;width:100%;margin-top:8px}.intro-t{grid-template-columns:1fr;grid-template-rows:auto;gap:16px;padding-bottom:28px;margin-bottom:28px}.intro h1{font-size:30px}.intro-t p,.lead{font-size:17px}
 .nums.n4{grid-template-columns:1fr 1fr;gap:24px 12px}.nums.n4 span{font-size:15px}
 .vals,.steps{grid-template-columns:1fr;gap:28px}.now{flex-direction:column;align-items:flex-start;gap:24px}
 .boss{grid-template-columns:1fr;gap:24px}.boss img{max-width:240px}.boss p{font-size:17px}
@@ -185,7 +186,7 @@ h2.t{margin-bottom:12px}
 <div class="mp" id="mp" hidden><div class="acc"><button type="button" class="ab" aria-expanded="false">Kauzy <span class="car">▾</span></button><div class="sub" hidden><a href="#"><b>Všechny kauzy</b></a><a href="#">Aktuální</a><a href="#">Dokončené</a></div><a class="ab" href="#">Aktuality</a><button type="button" class="ab" aria-expanded="false">O nás <span class="car">▾</span></button><div class="sub" hidden><a href="o-nas.html"><b>O nás</b></a><a href="#">O Kverulantovi</a><a href="#">Kverulantovi dárci</a><a href="#">Občasník</a><a href="#">Kontakt</a></div><span class="don" style="margin:16px 0">Darovat</span></div></div></div>
 
 <main>
-<section class="intro" id="s1"><div class="intro-t"><h1>Hlídáme, jak stát zachází s&nbsp;vašimi penězi</h1><div><p>Kverulant.org je nezávislá obecně prospěšná společnost. Od roku 2009 odhalujeme korupci, zastavujeme plýtvání veřejnými penězi a tlačíme na úřady, aby měřily všem stejně.</p><p>Nebereme peníze od státu. Platí nás lidé a firmy, kterým na tom záleží.</p></div></div><div class="nums n4"><div><b>118</b><span>kauz od roku 2009</span></div><div><b>88</b><span>z nich dokončených</span></div><div><b>72&nbsp;%</b><span>průměrná úspěšnost<br>dokončených kauz</span></div><div><b>4&nbsp;500+</b><span>dárců</span></div></div><p class="nums-note">Stav k 31. 12. 2025</p></section>
+<section class="intro" id="s1"><div class="intro-t"><h1>Hlídáme, jak stát zachází s&nbsp;vašimi penězi</h1><span class="don">Darovat</span><div><p>Kverulant.org je nezávislá obecně prospěšná společnost. Od roku 2009 odhalujeme korupci, zastavujeme plýtvání veřejnými penězi a tlačíme na úřady, aby měřily všem stejně.</p><p>Nebereme peníze od státu. Platí nás lidé a firmy, kterým na tom záleží.</p></div></div><div class="nums n4"><div><b>118</b><span>kauz od roku 2009</span></div><div><b>88</b><span>z nich dokončených</span></div><div><b>72&nbsp;%</b><span>průměrná úspěšnost<br>dokončených kauz</span></div><div><b>4&nbsp;500+</b><span>dárců</span></div></div><p class="nums-note">Stav k 31. 12. 2025</p></section>
 
 <section class="sec" id="poslani"><h2 class="t">Proč Kverulant existuje</h2><p class="lead">Politici a úřady rozhodují o penězích nás všech. Chceme, aby rozhodovali otevřeně a nesli za to odpovědnost.</p><div class="vals"><div><h3>Hájíme veřejnost</h3><p>Ozveme se tam, kde má jednotlivec proti úřadu nebo velké firmě malou šanci.</p></div><div><h3>Opíráme se o doklady</h3><p>Vycházíme ze smluv, auditů a rozpočtů. Dokumenty zveřejňujeme, ať si je může přečíst každý.</p></div><div><h3>Jsme nezávislí</h3><p>Nebereme peníze od státu, proto ho můžeme kritizovat bez ohledu na to, kdo zrovna vládne.</p></div></div></section>
 
