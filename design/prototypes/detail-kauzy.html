@@ -1,68 +1,244 @@
-<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Detail kauzy, náhled</title>
-<link rel="stylesheet" href="../fonts/fonts.css"><link rel="stylesheet" href="../../assets/css/tokens.css"><link rel="stylesheet" href="../../assets/css/buttons.css"><link rel="stylesheet" href="../../assets/css/article.css"><style>
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex"><title>Trubkové rámy na policejních vozidlech | Kverulant.org</title><meta name="description" content="Rámy na policejních vozech zranily nejméně 12 lidí a ohrožují chodce, cyklisty i motorkáře."><link rel="stylesheet" href="../fonts/fonts.css"><style>
 *{box-sizing:border-box}
-body{margin:0;background:#fff;font-family:'Open Sans',sans-serif}
-.kv-proto-hd{height:80px;display:flex;align-items:center;gap:24px;padding:0 24px;border-bottom:1px solid #e5e7eb}
-.kv-proto-hd img{height:52px}
-.kv-proto-hd small,.kv-proto-bc{color:#6b7280;font-size:14px}
-.kv-proto-page{max-width:1170px;margin:0 auto;padding:16px 15px 64px}
-.kv-proto-bc{margin:0 0 24px}
-.kv-proto-share{display:flex;align-items:center;gap:8px}
-.kv-proto-share span{width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;background:#3b5998;color:#fff;font-weight:700;font-size:14px}
-.kv-proto-share span:nth-child(2){background:#000}.kv-proto-share span:nth-child(3){background:#0a66c2}.kv-proto-share span:nth-child(4){background:#ff6600}
-.kv-proto-share small{margin-left:8px;color:#6b7280;font-size:12px}
-.kv-proto-buttons{display:flex;flex-wrap:wrap;gap:16px;margin-top:48px}
-.kv-proto-note{max-width:760px;margin:0 0 24px;padding:12px 16px;background:#f7f6fa;border-radius:4px;font-size:14px;color:#4b5563}
-</style></head><body>
-<div class="kv-proto-hd"><img src="logo.png" alt="Kverulant.org"><small>[hlavička]</small></div>
-<div class="kv-proto-page"><p class="kv-proto-bc">[drobečková navigace]</p>
-<p class="kv-proto-note">Náhled formátu detailu kauzy. Titulek a perex jsou ze skutečné kauzy, zbytek je zástupný text. Perex je dlouhý, jak ho dnes redaktoři píšou.</p>
-<div class="col-lg-9 casses" id="affair-body">
+body{margin:0;font-family:'Open Sans',sans-serif;color:#1f2937;background:#fff}
+.hd-ph{height:101px}
+.hd{position:fixed;top:0;left:0;right:0;box-sizing:border-box;z-index:50;height:100px;display:flex;align-items:center;padding:0 max(48px,calc(50vw - 584px));gap:40px;border-bottom:1px solid #e5e7eb;background:#fff;transition:height .25s ease,box-shadow .25s ease}
+.hd img{height:58px;width:auto;transition:height .25s ease}
+.nav{display:flex;gap:32px;font-weight:600;font-size:18px;letter-spacing:.01em;flex:1;justify-content:flex-end;transition:font-size .25s ease}
+.hd.is-small{height:68px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.hd.is-small img{height:40px}
+.hd.is-small .nav{font-size:16px}
+.don{background:#159946;color:#fff;font-weight:700;font-size:19px;height:48px;padding:0 28px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center}
+.ghost{border:2px solid #312782;color:#312782;font-weight:700;font-size:16px;height:48px;padding:0 24px;border-radius:4px;display:inline-flex;align-items:center;justify-content:center}
+.sec{padding:64px max(48px,calc(50vw - 584px))}
+.alt{background:#f7f6fa}
+h2{margin:0 0 32px;font-size:30px;line-height:1.3;color:#312782;font-weight:700}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center;padding:64px 48px;background:#fff}
+.hero h1{margin:0 0 16px;font-size:40px;line-height:1.2;color:#312782;font-weight:700}
+.hero p{margin:0 0 32px;font-size:18px;line-height:1.7;color:#4b5563}
+.btns{display:flex;gap:16px}
+.ph{background:linear-gradient(135deg,#efeef5,#e0def0);border-radius:4px;display:flex;align-items:center;justify-content:center;color:#6b7280;font-size:14px;text-align:center;padding:16px}
+.todo{color:#6b7280;font-style:italic}
+html{overflow-x:clip;overscroll-behavior-y:none;background:#312782}
+.hero2{position:relative;min-height:640px;display:flex;align-items:center;background:#211a5c;color:#fff;overflow:hidden}
+.hero2::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:min(100%,1920px);transform:translateX(-50%);z-index:0;background:linear-gradient(90deg,rgba(33,26,92,.92) 0%,rgba(49,39,130,.78) 38%,rgba(49,39,130,0) 68%),url("razima-hero.webp") no-repeat;background-size:100% 100%,max(85%,1140px) auto;background-position:0 0,100% 8%}
+@media (min-width:1921px){.hero2::after{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 10%,#000 90%,transparent 100%)}}
+.hero2-in{position:relative;z-index:2;width:100%;max-width:1264px;margin:0 auto;padding:64px 48px}
+.hero2 h1{margin:0 0 16px;max-width:560px;font-size:44px;line-height:1.15;color:#fff;font-weight:700}
+.hero2 p{margin:0 0 32px;max-width:520px;font-size:18px;line-height:1.7;color:#fff}
+.hero2 .todo{color:#e5e3f7}
+.hero2 .ghost{border-color:#fff;color:#fff}
+.hero2-cap{z-index:2;position:absolute;right:max(16px,calc(50% - 616px));bottom:12px;font-size:14px;font-weight:600;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.85)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:center}
+.nums-note{margin:24px 0 0;text-align:center;font-size:13px;color:#6b7280}
+.nums b{font-variant-numeric:tabular-nums;display:block;font-size:44px;line-height:1.2;color:#312782}
+.nums span{font-size:16px;color:#4b5563}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.c{display:flex;flex-direction:column;gap:12px}
+.c img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.c h3{margin:0;font-size:20px;line-height:1.3;color:#312782}
+.c p{margin:0;font-size:15px;line-height:1.6;color:#4b5563}
+.more{font-size:15px;font-weight:700;color:#312782;text-decoration:none}.more .ar{display:inline-block;color:#ee1718;transition:transform .15s ease}
+.center{display:flex;justify-content:center;margin-top:32px}
+.btn{height:44px;padding:0 28px;border:2px solid #312782;color:#312782;font-weight:700;font-size:16px;border-radius:4px;display:inline-flex;align-items:center}
+.news{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.n{padding:16px 0;border-bottom:1px solid #e5e7eb}
+.n small{display:block;font-size:14px;color:#6b7280;margin-bottom:4px}
+.n b{font-size:18px;line-height:1.4;color:#312782}
+.news2{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:start}
+.nmain{grid-column:span 2;display:flex;flex-direction:column;gap:12px}
+.nimg{display:block;aspect-ratio:2/1;width:100%;object-fit:cover;border-radius:4px}
+.nmain small,.ns small{font-size:14px;color:#6b7280}
+.nmain h3{margin:0;font-size:24px;line-height:1.25;color:#312782}
+.nmain p{margin:0;font-size:16px;line-height:1.6;color:#4b5563}
+.nside{display:flex;flex-direction:column}
+.ns{padding:26px 0;border-bottom:1px solid #d9d6e6}
+.ns:first-child{padding-top:0}
+.ns small{display:block;margin-bottom:4px}
+.ns b{display:block;font-size:16px;line-height:1.4;font-weight:600;color:#312782;margin-bottom:8px}
+.succ{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.s{display:flex;flex-direction:column;gap:12px}
+.s img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.sb{display:flex;flex-direction:column;gap:12px;flex:1}
+.s .more{margin-top:auto}
+.s h3{margin:0;font-size:20px;line-height:1.3;color:#312782}
+.s p{margin:0;font-size:15px;line-height:1.6;color:#4b5563}
+.cta-band{background:#312782;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:40px;padding:32px max(48px,calc(50vw - 584px))}
+.cta-band p{margin:0;font-size:18px;line-height:1.5;max-width:640px}
+.cta-band .don{flex:none}
+.gift{background:#efeef5;border-radius:4px;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.gift h2{margin:0 0 8px}
+.gift p{margin:0;font-size:16px;line-height:1.6;color:#4b5563}
+.seg{display:flex;border:2px solid #312782;border-radius:4px;overflow:hidden;margin-bottom:16px}
+.seg span{flex:1;text-align:center;height:44px;line-height:40px;font-weight:700;color:#312782}
+.seg .on{background:#312782;color:#fff}
+.chips .on{background:#312782;color:#fff}
+.chips{display:flex;gap:12px;margin-bottom:16px}
+.chips span{flex:1;height:44px;border:2px solid #312782;border-radius:4px;display:flex;align-items:center;justify-content:center;font-weight:700;color:#312782;background:#fff;font-size:15px}
+.gift .don{width:100%}
+.nl{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.nl h2{margin:0}
+.form{display:flex;gap:8px}
+.in{flex:1;height:48px;border:2px solid #9ca3af;border-radius:4px;padding:0 14px;display:flex;align-items:center;color:#6b7280;background:#fff}
+.go{height:48px;padding:0 24px;background:#312782;color:#fff;font-weight:700;border-radius:4px;display:flex;align-items:center}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.z{border:1px solid #e5e7eb;border-radius:4px;padding:24px;display:flex;flex-direction:column;gap:12px;background:#fff}
+.z h3{margin:0;font-size:20px;color:#312782}
+.z p{margin:0;font-size:15px;line-height:1.6;color:#4b5563}
+.ft{background:#312782;color:#fff;padding:48px max(48px,calc(50vw - 584px));font-size:15px;line-height:1.8}
+.ft .cols{display:grid;grid-template-columns:1.2fr 1fr 1.4fr;gap:48px}
+.ft h4{margin:0 0 8px;font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:#c9c5ee}
+.ft .bot{border-top:1px solid #5b52a8;margin-top:32px;padding-top:16px;font-size:13px;color:#d6d3f2;display:flex;gap:24px;flex-wrap:wrap}
+.ic{display:inline-block;width:40px;height:40px;border-radius:50%;background:#fff;margin-right:8px}
+/* mobil */
+.logos{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:24px}.logos span{height:96px;background:#fff;border:1px solid #e5e7eb;border-radius:4px;display:flex;align-items:center;justify-content:center;padding:16px}.logos img{max-width:100%;max-height:100%;object-fit:contain}
+.ft a,.ft span.l{color:#fff;font-size:15px;line-height:2;display:block}
+.ft a.il{display:inline;line-height:inherit;text-decoration:underline;text-underline-offset:3px}
+.ft .bot a{display:inline;font-size:13px;line-height:inherit;color:#d6d3f2}
+.ft .bot a:hover{color:#fff}
+.ft .consent{display:flex;gap:8px;align-items:flex-start;margin-top:10px;font-size:13px;line-height:1.5;color:#d6d3f2}.ft .consent input{margin-top:3px;accent-color:#ee1718;width:16px;height:16px;flex:none}.ft p{margin:0 0 12px;font-size:15px;line-height:1.6;color:#e5e3f7}
+.ft .cols{grid-template-columns:1.25fr 1.1fr .85fr 1.3fr;gap:24px 48px}.ft .nl{display:flex;gap:8px;margin-top:4px}.ft .nl .in{flex:1;height:44px;background:#fff;border:0;border-radius:4px;color:#6b7280;padding:0 14px;display:flex;align-items:center;font-size:15px}.ft .nl .b{height:44px;padding:0 20px;background:#fff;color:#312782;font-weight:700;border-radius:4px;display:flex;align-items:center;font-size:16px}
+.ft .c2 span.l{line-height:1.75}.ft .icons{display:flex;gap:12px;margin-top:4px}.ft .ic{width:40px;height:40px;border-radius:50%;background:#fff;display:inline-flex;align-items:center;justify-content:center;margin:0}
+.nav{align-self:stretch;align-items:stretch}.nv{position:relative;display:flex;align-items:center}.nv a,.nvb{color:inherit;font:inherit;font-weight:600;text-decoration:none}.nvb{background:none;border:0;padding:0;cursor:pointer;display:inline-flex;align-items:center}
+.car{font-size:12px;margin-left:6px;color:#6b7280}
+.dd{position:absolute;top:100%;right:0;background:#fff;border:1px solid #e5e7eb;border-radius:4px;box-shadow:0 8px 24px rgba(31,41,55,.08);min-width:240px;padding:8px 0;z-index:60}
+.nv:first-child .dd{left:0;right:auto}.dd[hidden]{display:none}.dd a{display:flex;align-items:center;height:44px;padding:0 20px;font-size:16px;font-weight:400;color:#1f2937}.dd a:hover{background:#e9e6f6}.dd .top{font-weight:700;color:#312782;border-bottom:1px solid #e5e7eb;margin-bottom:4px;height:48px}
+.nvb[aria-expanded=true],.nvb:hover{color:#312782}.nvb:focus-visible,.nv a:focus-visible,.dd a:focus-visible,.ham:focus-visible,.ab:focus-visible{outline:3px solid #312782;outline-offset:2px}
+.ham{background:none;border:0;cursor:pointer;padding:0}.mp{display:none}
+@media (max-width:900px){.mp{position:fixed;top:64px;left:0;right:0;bottom:0;background:#fff;z-index:49;overflow:auto;padding:0 16px}.mp[hidden]{display:none}.mp:not([hidden]){display:block}
+.ab{display:flex;justify-content:space-between;align-items:center;width:100%;height:52px;border:0;border-bottom:1px solid #e5e7eb;background:none;font:inherit;font-weight:600;font-size:17px;color:#1f2937;text-align:left;padding:0;cursor:pointer}a.ab{text-decoration:none}
+.acc .sub{background:#f7f6fa;margin:0 -16px;padding:4px 16px 4px 32px;border-bottom:1px solid #e5e7eb}.acc .sub[hidden]{display:none}.acc .sub a{display:flex;align-items:center;height:44px;font-size:16px;color:#1f2937;text-decoration:none}.acc .don{display:flex;width:100%}}
+.bar{display:none}
+.bar.off{opacity:0;visibility:hidden;pointer-events:none}.bar{transition:opacity .2s ease,visibility .2s ease}
+@media (max-width:900px){.hd{transition:height .25s ease,box-shadow .25s ease,transform .25s ease}.hd.is-hidden{transform:translateY(-100%)}}
+@media (max-width:900px){.hd-ph{height:65px}.hd{height:64px;padding:0 16px}.hd img{height:40px}.nav,.hd .don{display:none}
+.ham{display:block!important;margin-left:auto;font-size:26px;color:#312782}
+.sec{padding:48px 16px}
+h2{font-size:26px;margin-bottom:24px}
+.hero{grid-template-columns:1fr;gap:24px;padding:32px 16px}
+.hd,.hd.is-small{height:64px;padding:0 16px}.hd img,.hd.is-small img{height:34px}
+.hero2{min-height:620px;align-items:flex-end}
+.hero2::after{width:100%;background:linear-gradient(0deg,rgba(33,26,92,.95) 0%,rgba(49,39,130,.8) 48%,rgba(49,39,130,0) 80%),url("razima-hero-siroka.webp") 68% 20%/cover no-repeat}
+.hero2-in{padding:32px 16px 40px}.hero2 h1{font-size:30px}.hero2 p{font-size:17px;margin-bottom:24px}
+.hero2-cap{display:none}
+.hero h1{font-size:30px}.hero p{font-size:17px;margin-bottom:24px}
+.btns{flex-direction:column}.btns .don,.btns .ghost{width:100%}
+.nums{grid-template-columns:1fr;gap:16px}.nums b{font-size:36px}
+.cards,.succ,.two,.news,.news2,.gift,.nl,.ft .cols{grid-template-columns:1fr!important}.news2{gap:24px}.nmain{grid-column:auto}.nmain h3{font-size:22px}
+.cards,.succ{gap:0}.c,.s{padding:24px 0;border-bottom:1px solid #e5e7eb}
+.gift{padding:24px;gap:24px}.cta-band{flex-direction:column;align-items:stretch;text-align:left;gap:20px;padding:28px 16px}.cta-band .don{width:100%}.chips{display:grid;grid-template-columns:1fr 1fr}
+.ft{padding:40px 24px;text-align:center}.ft .bot{gap:8px 20px}.ft .nl,.ft .icons,.ft .bot{justify-content:center}.ft .icons{flex-wrap:wrap}.ft p{text-wrap:balance}.ft .cols{gap:32px}.logos{grid-template-columns:repeat(3,1fr)}.ft .cols{grid-template-columns:1fr!important}
+.nl{gap:16px}.form{flex-direction:column}.go{justify-content:center}
+.bar{display:block;position:sticky;bottom:0;background:#fff;border-top:1px solid #e5e7eb;padding:10px max(16px,env(safe-area-inset-right)) calc(18px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+.bar .don{width:100%}}
+.ham{display:none}
+/* Chování po najetí myší (jen zařízení s myší; odkazy zatím nevedou nikam) */
+.ft .nl .b,.seg span,.don,.ghost,.btn,.more,.c,.s,.nmain,.ns,.z,.chips span,.ft a,.ft .ic,.nv>a,.dd a,.ab{cursor:pointer}
+.seg span,.don,.ghost,.btn,.chips span,.z,.ft .ic{transition:background-color .15s ease,color .15s ease,border-color .15s ease}
+.don:focus-visible,.ghost:focus-visible,.btn:focus-visible{outline:3px solid #312782;outline-offset:2px}
+@media (hover:hover){
+.don:hover{background:#15803d}
+.ghost:hover{background:#312782;color:#fff}
+.hero2 .ghost:hover{background:#fff;color:#312782}
+.btn:hover{background:#312782;color:#fff}
+.c:hover h3,.s:hover h3,.nmain:hover h3,.ns:hover b{text-decoration:underline;text-underline-offset:3px}
+.c:hover .more,.s:hover .more,.nmain:hover .more,.ns:hover .more{color:#ee1718}.c:hover .ar,.s:hover .ar,.nmain:hover .ar,.ns:hover .ar{transform:translateX(4px)}
+.z:hover{border-color:#312782}
+.chips span:not(.on):hover{background:#efeef5}
+.seg span:not(.on):hover{background:#efeef5}
+.nv>a:hover{color:#312782}
+.ft a:hover{text-decoration:underline;text-underline-offset:3px}
+.ft .ic:hover,.ft .nl .b:hover{background:#e5e3f7}
+}
+</style><link rel="stylesheet" href="detail.css"></head><body id="b">
+<div class="hd-ph"><div class="hd"><a href="homepage.html" style="display:flex"><img src="logo/logo-claim-kdyz-s-verejnosti.svg" alt="Kverulant.org, úvodní stránka"></a><div class="nav"><span class="nv"><button type="button" class="nvb" aria-expanded="false">Kauzy<span class="car">▾</span></button><div class="dd" hidden><a class="top" href="#">Všechny kauzy</a><a href="#">Aktuální</a><a href="#">Dokončené</a></div></span><span class="nv"><a href="#">Aktuality</a></span><span class="nv"><button type="button" class="nvb" aria-expanded="false">O nás<span class="car">▾</span></button><div class="dd" hidden><a class="top" href="o-nas.html">O nás</a><a href="#">O Kverulantovi</a><a href="#">Kverulantovi dárci</a><a href="#">Občasník</a><a href="#">Kontakt</a></div></span></div><a class="don" href="https://www.darujme.cz/projekt/141">Darovat</a><button type="button" class="ham" id="ham" aria-expanded="false" aria-label="Menu">☰</button></div>
+<div class="mp" id="mp" hidden><div class="acc"><button type="button" class="ab" aria-expanded="false">Kauzy <span class="car">▾</span></button><div class="sub" hidden><a href="#"><b>Všechny kauzy</b></a><a href="#">Aktuální</a><a href="#">Dokončené</a></div><a class="ab" href="#">Aktuality</a><button type="button" class="ab" aria-expanded="false">O nás <span class="car">▾</span></button><div class="sub" hidden><a href="o-nas.html"><b>O nás</b></a><a href="#">O Kverulantovi</a><a href="#">Kverulantovi dárci</a><a href="#">Občasník</a><a href="#">Kontakt</a></div><a class="don" style="margin:16px 0" href="https://www.darujme.cz/projekt/141">Darovat</a></div></div></div>
+
+<main>
+<article class="det">
+<div id="s1"><nav class="bc" aria-label="Drobečková navigace"><a href="homepage.html">Úvod</a> / <a href="#">Kauzy</a></nav>
 <h1>Trubkové rámy na policejních vozidlech jsou nebezpečné nejen pro chodce</h1>
-<div class="wp-socializer wpsr-share-icons"><div class="kv-proto-share"><span>f</span><span>X</span><span>in</span><span>+</span><small>[sdílecí tlačítka, plugin WP Socializer]</small></div></div>
-<p class="has-drop-cap wp-block-paragraph"><strong><strong><strong><strong>Policie používá od roku 2019 vozidla s nebezpečným útočným trubkovým rámem. Kverulant.org proti tomu opakovaně protestuje. Nejen proto, že rámy jsou krajně nebezpečné pro chodce, ale i proto, že policisté s rámy už několikrát úmyslně bourali do jiných vozidel. Dělo se tak často z banálních důvodů a už při tom zranili nejméně 12 lidí. Rámy sráželi i motorkáře nebo cyklisty. V jednom případě byl řidič zastavovaného vozidla zabit. Ministerstvo vnitra však v nákupech podobných vozů pokračuje. Jeden kus luxusního SUV tak vychází na 1,6 milionu korun. Do konce roku 2025 je to celkem 352 kusů SUV nejvyšší modelové řady Škoda. Proti Octaviím (z roku 2019) je každý Kodiaq o milion korun dražší a zůstal mu „ochranný“ rám, určený k takzvanému PITování. PITovat přitom není koho, protože tuzemští řidiči na výzvu PČR obvykle poslušně zastavují. Policejní rámy jednoznačně ohrožují chodce (jen v roce 2025 jeden mrtvý a dva těžce zranění), cyklisty i motorkáře a navíc jsou neekonomické. </strong><strong>Žádný jiný sbor v Evropě je u pořádkové ani dopravní policie nepoužívá.&nbsp;</strong><a href="https://www.kverulant.org/podarujte-kverulanta-zaslouzi-si-to/" target="_blank" rel="noreferrer noopener"><strong>Prosíme, podpořte naši práci na této kauze alespoň malým darem.</strong></a></strong></strong></strong></p>
+<p class="meta"><b>Aktuální kauza</b> · Aktualizováno [datum]</p></div>
+<div class="det-g">
+<nav class="toc" aria-labelledby="toc-h"><h2 id="toc-h">Obsah</h2><ol><li><a href="#nebezpeci">Proč jsou rámy nebezpečné</a></li><li><a href="#cena">Kolik vozy stojí</a></li><li><a href="#evropa">Jak to dělají jinde v Evropě</a></li><li><a href="#dal">Co bude dál</a></li></ol></nav>
+<div class="txt">
+<figure><img src="p2.png" alt="Policejní vozy se zapnutými majáky v noční ulici"><figcaption>[Popisek obrázku, foto: zdroj]</figcaption></figure>
 
-<figure class="wp-block-image size-large"><img src="p0.png" alt="" width="344" height="242" style="width:100%;aspect-ratio:16/9;object-fit:cover">
-<figcaption class="wp-element-caption">[Popisek obrázku, foto: zdroj]</figcaption>
-</figure>
+<section class="sum"><h2>Ve zkratce</h2><ul><li>Policie používá vozidla s trubkovým rámem od roku 2019.</li><li>Policisté s rámy už zranili nejméně 12 lidí, jeden řidič zemřel.</li><li>Žádný jiný sbor v Evropě je u pořádkové ani dopravní policie nepoužívá.</li></ul></section>
 
-<p class="wp-block-paragraph"><strong>[Mezititulek, v obsahu je to tučný odstavec]</strong></p>
+<details class="toc-m"><summary>Obsah</summary><ol><li><a href="#nebezpeci">Proč jsou rámy nebezpečné</a></li><li><a href="#cena">Kolik vozy stojí</a></li><li><a href="#evropa">Jak to dělají jinde v Evropě</a></li><li><a href="#dal">Co bude dál</a></li></ol></details>
 
-<p class="wp-block-paragraph">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+<p>Rámy ohrožují chodce, cyklisty i motorkáře. Kverulant.org proti nim opakovaně protestuje, ministerstvo vnitra ale v nákupech podobných vozů pokračuje.</p>
 
-<p class="wp-block-paragraph">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. <a href="#">Odkaz uvnitř textu</a> excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<figure><button type="button" class="vid" aria-label="Přehrát video"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="34" fill="none" stroke="#fff" stroke-width="3"/><path d="M29 23v26l21-13z" fill="#fff"/></svg></button><figcaption>[Popisek videa. Když video není, blok se nezobrazí.]</figcaption></figure>
 
-<h2 class="wp-block-heading">[Další mezititulek jako H2]</h2>
+<h2 id="nebezpeci">Proč jsou rámy nebezpečné</h2>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+<p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. <a href="#">Odkaz uvnitř textu</a> excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 
-<p class="wp-block-paragraph">Curabitur pretium tincidunt lacus. Nulla gravida orci a odio. Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida.</p>
+<h2 id="cena">Kolik vozy stojí</h2>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+<div class="fact"><b>1,6 milionu Kč</b><p>stojí jeden kus luxusního SUV. Do konce roku 2025 jich bylo celkem 352.</p><small>Zdroj: [odkaz na dokument]</small></div>
+<p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. <a href="#">Odkaz uvnitř textu</a> excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 
-<ul class="wp-block-list">
-<li>[Položka seznamu]</li>
-<li>[Položka seznamu s <a href="#">odkazem</a>]</li>
-<li>[Položka seznamu]</li>
-</ul>
+<!-- Výzva k daru uprostřed textu -->
+<aside class="ask" aria-label="Výzva k daru"><div><b>Pomozte nám kauzu dotáhnout</b><p>Nebereme peníze od státu. Naši práci platí lidé, kterým na ní záleží.</p></div><a class="don" href="https://www.darujme.cz/projekt/141">Darovat</a></aside>
 
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio">
-<div class="wp-block-embed__wrapper"><iframe title="[video]" width="1170" height="658" src="about:blank" style="background:#1f2937"></iframe></div>
-</figure>
+<h2 id="evropa">Jak to dělají jinde v Evropě</h2>
+<p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. <a href="#">Odkaz uvnitř textu</a> excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+<ul><li>[Položka seznamu]</li><li>[Položka seznamu s <a href="#">odkazem</a>]</li><li>[Položka seznamu]</li></ul>
 
-<p class="wp-block-paragraph"><strong>[Mezititulek před šedým boxem]</strong></p>
+<h2 id="dal">Co bude dál</h2>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
 
-<div class="wp-block-group"><div class="wp-block-group__inner-container">
-<p class="has-cyan-bluish-gray-background-color has-background wp-block-paragraph">[Šedý box z editoru. Barvu a vnitřní odsazení určuje jádro WordPressu.]</p>
-</div></div>
+<div class="share"><b>Sdílet</b><a href="#">Facebook</a><a href="#">X</a><a href="#">LinkedIn</a><button type="button">Kopírovat odkaz</button></div>
 
-<p class="wp-block-paragraph">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. <a href="#">Odkaz uvnitř textu</a> excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
-
-<p class="wp-block-paragraph"><strong>Prosba o podporu</strong></p>
-
-<p class="wp-block-paragraph">[Text výzvy k daru, <a href="#">odkaz</a>.]</p>
-
-<div class="wp-socializer wpsr-share-icons"><div class="kv-proto-share"><span>f</span><span>X</span><span>in</span><span>+</span><small>[sdílecí tlačítka, plugin WP Socializer]</small></div></div>
-
-<div class="kv-proto-buttons">
-<a class="kv-btn kv-btn--outline" href="#">Zpět na výpis kauz</a>
-<a class="kv-btn kv-btn--donate" href="#">Chci darovat</a>
+<section class="rel"><h2>Aktuality k této kauze</h2><a href="detail-clanku.html"><small>[datum]</small>[Titulek nejnovějšího článku ke kauze]</a><a href="detail-clanku.html"><small>[datum]</small>[Titulek staršího článku ke kauze]</a></section>
 </div>
 </div>
-</div></body></html>
+</article>
+
+<!-- Výzva k daru na konci: v šabloně automaticky u každé kauzy i článku -->
+<section class="sec after"><div class="gift"><div><h2>Podpořte Kverulant.org</h2><p>Od roku 2009 odhalujeme korupci, zastavujeme plýtvání veřejnými penězi a tlačíme na úřady, aby měřily všem stejně. Nebereme peníze od státu – naši nezávislost drží firmy a lidé, kterým záleží na prostředí, ve kterém podnikají i žijí.</p></div><div><div class="seg"><span class="on">Měsíčně</span><span>Jednorázově</span></div><div class="chips"><span>200 Kč</span><span>500 Kč</span><span>1 000 Kč</span><span>Jiná částka</span></div><a class="don" href="https://www.darujme.cz/projekt/141">Darovat</a><p style="font-size:13px;margin:10px 0 0;line-height:1.5;color:#6b7280">Po kliknutí vás přesměrujeme na Darujme.cz, kde platbu zpracují.</p></div></div>
+<div class="nws"><div><h2>Zatím nechcete darovat?</h2><p>Nechte si posílat informace o nejdůležitějších kauzách.</p></div><a class="btn" href="#">Přihlásit se k odběru</a></div></section>
+
+<section class="sec alt"><h2>Další kauzy</h2><div class="cards"><a class="c" href="#"><img src="p0.png" alt=""><h3>Stát organizuje plošné šmírování</h3><p>Plošný sběr dat o našich hovorech, zprávách a pohybu je podle dvou soudů nezákonný. Přesto pokračuje, a tak chystáme žalobu.</p><span class="more">Přečíst <span class="ar">→</span></span></a><a class="c" href="#"><img src="p1.png" alt=""><h3>Pranýř nepoctivých obchodníků</h3><p>Pokuty od ČOI jsou často směšně nízké, takže se podvádět vyplatí. Upozorňujeme na nejkřiklavější případy.</p><span class="more">Přečíst <span class="ar">→</span></span></a><a class="c" href="#"><img src="kauza-billboardy.jpg" alt=""><h3>Pražské stavební předpisy</h3><p>Prosadili jsme pravidla, která v Praze zásadně omezila velkoplošnou reklamu.</p><span class="more">Přečíst <span class="ar">→</span></span></a></div><div class="center"><a class="btn" href="#">Všechny kauzy</a></div></section>
+</main>
+<footer class="ft"><div class="cols" style="grid-template-columns:1.2fr 1.1fr .8fr 1.3fr">
+   <div><div style="background:#fff;border-radius:4px;padding:12px 16px;display:inline-block;max-width:100%"><img src="logo/logo-claim-kdyz-s-verejnosti.svg" style="width:260px;max-width:100%;height:auto;display:block" alt="Kverulant.org"></div></div>
+   <div class="c2"><h4>Kontakt</h4><span class="l" style="font-size:15px;line-height:1.8">Kverulant.org o.p.s.<br>Pražská 1148, Praha 10, 102 00<br>info@kverulant.org<br>IČO 28925165 · <a class="il">Výpis z rejstříku</a></span></div>
+   <div><h4>Web</h4><a>Kauzy</a><a>Aktuality</a><a>O nás</a><a>E-shop</a><a>Kverulantův podcast</a><a>Aprílové vtipy</a><a lang="en" style="margin-top:8px"><svg viewBox="0 0 60 30" width="24" height="12" style="vertical-align:-1px;margin-right:8px;border-radius:2px" aria-hidden="true"><clipPath id="t"><path d="M30 15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><path d="M0 0v30h60v-30z" fill="#012169"/><path d="M0 0l60 30m0-30l-60 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30l-60 30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30m-30-15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30m-30-15h60" stroke="#C8102E" stroke-width="6"/></svg>About Kverulant</a></div>
+   <div><h4>Newsletter</h4><p>Chcete dostávat informace o nejdůležitějších kauzách?</p><div class="nl"><div class="b">Přihlásit se k odběru</div></div>
+    <h4 style="margin-top:28px">Sítě</h4><div class="icons"><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><text x="12" y="19" text-anchor="middle" font-family="Open Sans" font-weight="700" font-size="20" fill="#312782" stroke="none">f</text></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5L5 19"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3.5"/><path d="M10 9.5v5l4.5-2.5z" fill="#312782"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.8" cy="7.2" r=".6" fill="#312782"/></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><text x="12" y="18" text-anchor="middle" font-family="Open Sans" font-weight="700" font-size="14" fill="#312782" stroke="none">in</text></svg></span><span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#312782" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4M9 21h6"/></svg></span></div></div>
+  </div>
+  <div class="bot"><span>© Kverulant.org o.p.s.</span><a>Ochrana údajů</a><a>Výroční zprávy a další informace</a><a>Archiv Národní knihovny</a><a>Síť k ochraně demokracie</a><a>Nastavení cookies</a></div></footer>
+<div class="bar"><a class="don" href="https://www.darujme.cz/projekt/141">Darovat</a></div>
+<script>(function(){var h=document.querySelector(".hd");function f(){var y=window.scrollY,s=h.classList.contains("is-small");if(!s&&y>60)h.classList.add("is-small");else if(s&&y<8)h.classList.remove("is-small")}f();window.addEventListener("scroll",f,{passive:true})})();</script>
+<script>(function(){var nv=document.querySelectorAll(".nvb"),h=document.getElementById("ham"),mp=document.getElementById("mp");
+function closeAll(){nv.forEach(function(b){b.setAttribute("aria-expanded","false");b.nextElementSibling.hidden=true})}
+nv.forEach(function(b){b.addEventListener("click",function(e){e.stopPropagation();var o=b.getAttribute("aria-expanded")==="true";closeAll();if(!o){b.setAttribute("aria-expanded","true");b.nextElementSibling.hidden=false}})});
+document.addEventListener("click",closeAll);document.addEventListener("keydown",function(e){if(e.key==="Escape")closeAll()});
+h.addEventListener("click",function(){var o=h.getAttribute("aria-expanded")==="true";h.setAttribute("aria-expanded",String(!o));mp.hidden=o;h.textContent=o?"☰":"✕"});
+mp.querySelectorAll("button.ab").forEach(function(b){b.addEventListener("click",function(){var o=b.getAttribute("aria-expanded")==="true";b.setAttribute("aria-expanded",String(!o));b.nextElementSibling.hidden=o})})})();</script>
+<script>(function(){
+var seg=document.querySelectorAll(".seg span");seg.forEach(function(o){o.addEventListener("click",function(){seg.forEach(function(x){x.classList.remove("on")});o.classList.add("on")})});
+var ch=document.querySelectorAll(".chips span");ch.forEach(function(o){o.addEventListener("click",function(){ch.forEach(function(x){x.classList.remove("on")});o.classList.add("on")})});
+var nums=document.querySelectorAll(".nums b[data-to]");
+if(!nums.length||!("IntersectionObserver" in window)||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+function run(el){var to=+el.dataset.to,suf=el.dataset.suf||"",t0=null,d=1200;
+function step(t){if(t0===null)t0=t;var p=Math.min((t-t0)/d,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(to*e).toLocaleString("cs-CZ")+suf;if(p<1)requestAnimationFrame(step)}
+requestAnimationFrame(step)}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);run(x.target)}})},{threshold:.6});
+nums.forEach(function(n){io.observe(n)})})();</script>
+<script>(function(){
+var hd=document.querySelector(".hd"),ham=document.getElementById("ham"),mq=window.matchMedia("(max-width:900px)"),last=0;
+function onScroll(){var y=Math.max(0,window.scrollY),open=ham&&ham.getAttribute("aria-expanded")==="true";
+if(!mq.matches||open||y<80){hd.classList.remove("is-hidden")}
+else if(y>last+6){hd.classList.add("is-hidden")}
+else if(y<last-6){hd.classList.remove("is-hidden")}
+last=y}
+window.addEventListener("scroll",onScroll,{passive:true});mq.addEventListener("change",onScroll);
+var bar=document.querySelector(".bar"),hero=document.getElementById("s1");
+if(bar&&hero&&"IntersectionObserver" in window){bar.classList.add("off");
+new IntersectionObserver(function(en){bar.classList.toggle("off",en[0].isIntersecting)},{threshold:0}).observe(hero)}})();</script>
+</body></html>

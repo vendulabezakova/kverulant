@@ -11,8 +11,8 @@ HTML prototypy, ze kterých mockupy vznikly. Otevřou se dvojklikem.
 - `homepage.html`: celá homepage. Texty v hranatých závorkách jsou placeholdery, obsah dodá Kverulant.
 - `o-nas.html`: přehledová stránka O nás. Čísla jsou z výroční zprávy 2025 a z homepage. Medailonek (`razima-medailonek.webp`, výřez z fotky od Kverulantu) čeká na text od Vojty. Texty jsou návrh, chybějící údaje jsou v hranatých závorkách. Hlavička a patička jsou stejné jako v `homepage.html`.
 - `karty.html`: karty kauz.
-- `detail-kauzy.html`: detail kauzy s dlouhým perexem, jak ho dnes redaktoři píšou. Titulek a perex jsou ze skutečné kauzy, zbytek je zástupný text.
-- `detail-kauzy-kratky-perex.html`: totéž s krátkým perexem (doporučená délka). Používají `assets/css/article.css`.
+- `detail-kauzy.html` a `detail-clanku.html`: detail kauzy a detail článku (aktuality). Mají stejnou strukturu a společný vzhled v `detail.css`, liší se jen obsahem. Titulky a fakta jsou skutečné, zbytek je zástupný text.
+- `detail-kauzy-kratky-perex.html`: starší náhled detailu kauzy s krátkým perexem. Používá `assets/css/article.css`.
 
 Fotografie `p0–p2.png`, `razima-hero.webp` (desktop, postava z původní fotky, zvětšená a doostřená, na pozadí upraveném a rozšířeném pomocí AI) a `razima-hero-siroka.webp` (mobil, zvětšený a doostřený výřez) jsou fotky od Kverulantu, jen pro náhled prototypů. Do šablony nepatří a nahradí je kvalitnější fotky od Kverulantu.
 
